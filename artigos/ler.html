@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087f8c">
+<meta name="description" content="Artigo educativo de enfermagem e saúde.">
+<title>Artigo | Enfermagem com Cuidado e Amor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f9fa;color:#18343b;font:16px/1.75 system-ui,sans-serif}.wrap{width:min(850px,calc(100% - 32px));margin:auto}header{background:#fff;border-bottom:1px solid #dce9eb;padding:17px 0}.brand{font-weight:850;color:#087f8c;text-decoration:none}main{padding:25px 0 65px}.crumb{font-size:.88rem;color:#668087}.crumb a,.back{color:#087f8c;text-decoration:none;font-weight:750}.article{background:#fff;border:1px solid #dce9eb;border-radius:24px;overflow:hidden;box-shadow:0 9px 26px #174b530c}.cover{width:100%;max-height:420px;object-fit:cover;display:block;background:#e7f5f4}.content{padding:clamp(22px,5vw,48px)}.tag{color:#087f8c;font-size:.78rem;font-weight:850;text-transform:uppercase;letter-spacing:.5px}.content h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;letter-spacing:-1px;margin:10px 0}.sub{font-size:1.12rem;color:#60777d;margin:0 0 14px}.meta{font-size:.88rem;color:#789096;margin-bottom:25px}.prose h2,.prose h3{line-height:1.25;color:#17464e;margin-top:1.6em}.prose p{margin:.8em 0}.prose ul,.prose ol{padding-left:1.5em}.prose img{max-width:100%;height:auto;border-radius:12px}.prose blockquote{margin:1.2em 0;padding:12px 18px;border-left:4px solid #087f8c;background:#f0f9f9;color:#49666d}.refs{margin-top:32px;padding-top:22px;border-top:1px solid #dce9eb}.refs h2{font-size:1.1rem}.refs li{overflow-wrap:anywhere;margin:8px 0}.notice{margin-top:25px;padding:15px;background:#f0f9f9;border-radius:14px;color:#526d74;font-size:.9rem}.back{display:inline-block;margin:24px 0}.error{padding:35px;text-align:center;background:white;border:1px solid #dce9eb;border-radius:18px}.error a{color:#087f8c;font-weight:800}footer{padding:20px 0;border-top:1px solid #dce9eb;background:white;color:#668087;font-size:.86rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../">✚ Enfermagem com Cuidado e Amor</a></div></header>
+<main class="wrap"><p class="crumb"><a href="./">Artigos</a> / Leitura</p><div id="article-root"><div class="error">A carregar artigo…</div></div><a class="back" href="./">← Voltar à biblioteca</a></main>
+<footer><div class="wrap">© 2026 Enfermagem com Cuidado e Amor · Conteúdo educativo</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script>
+(async function(){
+ const root=document.getElementById('article-root');
+ const slug=new URLSearchParams(location.search).get('slug');
+ if(!slug){root.innerHTML='<div class="error">Artigo não indicado. <a href="./">Voltar à biblioteca</a>.</div>';return}
+ try{
+  const response=await fetch('./articles.json',{cache:'no-store'});if(!response.ok)throw new Error('Não foi possível obter os artigos.');
+  const data=await response.json();const article=(Array.isArray(data.articles)?data.articles:[]).find(item=>item.slug===slug);
+  if(!article)throw new Error('Este artigo não foi encontrado ou ainda não está publicado.');
+  document.title=article.title+' | Enfermagem com Cuidado e Amor';
+  const description=article.description||'Artigo educativo de enfermagem e saúde.';
+  document.querySelector('meta[name="description"]').content=description;
+  const date=article.date?new Date(article.date).toLocaleDateString('pt-PT'):'';
+  const cover=article.image?'<img class="cover" src="'+DOMPurify.sanitize(article.image)+'" alt="'+DOMPurify.sanitize(article.image_alt||article.title)+'">':'';
+  const body=DOMPurify.sanitize(marked.parse(article.body||''));
+  const references=Array.isArray(article.references)?article.references.filter(Boolean):[];
+  const refs=references.length?'<section class="refs"><h2>Referências e fontes</h2><ol>'+references.map(ref=>'<li>'+DOMPurify.sanitize(ref)+'</li>').join('')+'</ol></section>':'';
+  const disclaimer=article.disclaimer||'Conteúdo exclusivamente educativo. Não substitui avaliação, diagnóstico ou orientação de um profissional de saúde.';
+  root.innerHTML='<article class="article">'+cover+'<div class="content"><span class="tag">'+DOMPurify.sanitize(article.category||'Artigo educativo')+'</span><h1>'+DOMPurify.sanitize(article.title)+'</h1><p class="sub">'+DOMPurify.sanitize(description)+'</p><div class="meta">'+(article.author?DOMPurify.sanitize(article.author)+' · ':'')+date+'</div><div class="prose">'+body+'</div>'+refs+'<div class="notice">'+DOMPurify.sanitize(disclaimer)+'</div></div></article>';
+ }catch(error){root.innerHTML='<div class="error">'+error.message+' <a href="./">Voltar à biblioteca</a>.</div>'}
+})();
+</script>
+</body>
+</html>
