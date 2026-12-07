@@ -6,4 +6,23 @@
 <section class="panel"><h2>Pergunta para reflexão</h2><p><strong>Qual é a atitude mais adequada?</strong></p><div id="options"><button class="option" data-c="0">A. Acrescentar por iniciativa própria uma nota em nome do profissional responsável, para acelerar o processo.</button><button class="option" data-c="1">B. Comunicar prontamente a informação ao profissional responsável, confirmar que é avaliada e registada por quem tem competência, seguindo as regras da instituição.</button><button class="option" data-c="0">C. Não mencionar o episódio, porque o turno já terminou.</button></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
 <section class="panel"><h2>Porque esta resposta é mais segura?</h2><ul><li>A comunicação atempada ajuda a evitar perda de informação relevante na passagem de turno.</li><li>Os registos devem ser claros, objectivos, oportunos e feitos por quem tem responsabilidade e autorização para os realizar.</li><li>Não se deve escrever em nome de outra pessoa, alterar informação sem autorização ou registar algo que não foi observado.</li><li>Quando existe dúvida, deve pedir-se orientação ao profissional responsável e seguir as normas locais.</li></ul><p>Na comunicação, é útil distinguir o que a pessoa relatou, o que foi observado, o que foi realizado e a quem a informação foi transmitida, respeitando a confidencialidade.</p></section>
 <div class="note"><strong>Importante:</strong> este caso é fictício e destina-se à aprendizagem. As regras de documentação, supervisão, confidencialidade e passagem de turno devem respeitar a legislação, as competências profissionais e os protocolos da instituição.</div><p><strong>Para aprofundar:</strong> reveja os princípios de segurança e continuidade dos cuidados nos materiais de estudo do portal.</p><p><a class="back" href="./">← Voltar aos casos clínicos</a></p></main>
-<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A informação deve ser comunicada sem demora e registada por quem tem competência e autorização, de acordo com as regras do serviço.':'Não é a opção mais segura. A resposta adequada é B: comunicar prontamente ao profissional responsável e assegurar que a informação é avaliada e registada por quem tem competência, seguindo as regras da instituição.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script></body></html>
+<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A informação deve ser comunicada sem demora e registada por quem tem competência e autorização, de acordo com as regras do serviço.':'Não é a opção mais segura. A resposta adequada é B: comunicar prontamente ao profissional responsável e assegurar que a informação é avaliada e registada por quem tem competência, seguindo as regras da instituição.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script><script>
+/* Depois da escolha, mostrar a letra e o texto integral da opção correcta. */
+document.addEventListener('click',function(event){
+ const chosen=event.target.closest('.option,.opt');
+ if(!chosen)return;
+ const correct=document.querySelector('.option.good,.opt.good');
+ const feedback=document.getElementById('feedback');
+ if(!correct||!feedback)return;
+ const previous=feedback.textContent.trim();
+ const explanation=previous
+   .replace(/^Correcto\.\s*/,'')
+   .replace(/^Não é a opção mais segura\.\s*/,'')
+   .replace(/^A resposta correcta é [A-C]\.\s*/,'');
+ feedback.style.whiteSpace='pre-line';
+ feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\n'
+   +(chosen===correct?'Correcto! ':'A opção seleccionada não está correcta. ')
+   +(explanation||'Consulte a explicação apresentada neste caso.');
+});
+</script>
+</body></html>
