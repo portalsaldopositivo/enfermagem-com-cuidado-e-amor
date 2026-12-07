@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Comunicação e registo em enfermagem</title>
+<desc id="desc">Ilustração educativa de uma profissional de saúde a transmitir informação junto de um quadro de registo clínico.</desc>
+<rect width="1200" height="650" rx="34" fill="#e9f7f6"/>
+<circle cx="1010" cy="120" r="75" fill="#d2eeeb"/>
+<circle cx="170" cy="520" r="110" fill="#d2eeeb"/>
+<path d="M0 530 Q250 470 470 535 T900 520 T1200 535 V650 H0Z" fill="#d9efed"/>
+<!-- Clipboard -->
+<rect x="715" y="105" width="330" height="420" rx="28" fill="#fff" stroke="#b8d8d8" stroke-width="8"/>
+<rect x="810" y="82" width="140" height="52" rx="15" fill="#087f8c"/>
+<rect x="760" y="175" width="240" height="58" rx="13" fill="#e8f5f4"/>
+<path d="M785 203l15 15 28-34" fill="none" stroke="#087f8c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="850" y="194" width="125" height="12" rx="6" fill="#7aa9aa"/>
+<rect x="760" y="270" width="240" height="58" rx="13" fill="#e8f5f4"/>
+<path d="M785 298l15 15 28-34" fill="none" stroke="#087f8c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="850" y="289" width="125" height="12" rx="6" fill="#7aa9aa"/>
+<rect x="760" y="365" width="240" height="58" rx="13" fill="#fff4dd"/>
+<circle cx="800" cy="394" r="13" fill="#d69b36"/>
+<rect x="850" y="388" width="125" height="12" rx="6" fill="#bca36f"/>
+<!-- Nurse figure -->
+<circle cx="365" cy="220" r="82" fill="#9a6047"/>
+<path d="M285 217q-8-112 83-115 87 8 82 110-30-34-69-39-50 0-96 44" fill="#263f4c"/>
+<path d="M290 202q-15 83 27 112l-5-58zM445 195q16 80-28 120l7-62z" fill="#263f4c"/>
+<path d="M275 385q18-100 90-100 86 0 108 100l26 178H247z" fill="#087f8c"/>
+<path d="M336 292l29 42 30-42" fill="#fff"/>
+<path d="M350 335h30v45h-30z" fill="#fff"/>
+<path d="M365 344v27m-13-13h26" stroke="#087f8c" stroke-width="7" stroke-linecap="round"/>
+<path d="M290 403q-45 20-74 64" fill="none" stroke="#9a6047" stroke-width="28" stroke-linecap="round"/>
+<path d="M451 407q49 17 85 57" fill="none" stroke="#9a6047" stroke-width="28" stroke-linecap="round"/>
+<!-- Speech bubble -->
+<path d="M450 90h190a25 25 0 0 1 25 25v72a25 25 0 0 1-25 25h-78l-40 35v-35h-72a25 25 0 0 1-25-25v-72a25 25 0 0 1 25-25" fill="#fff" stroke="#b8d8d8" stroke-width="6"/>
+<circle cx="490" cy="151" r="10" fill="#087f8c"/><circle cx="535" cy="151" r="10" fill="#087f8c"/><circle cx="580" cy="151" r="10" fill="#087f8c"/>
+<!-- Person receiving information -->
+<circle cx="585" cy="440" r="49" fill="#bd8060"/>
+<path d="M536 435q-2-62 51-64 51 6 50 65-28-20-51-19-25 0-50 18" fill="#344b58"/>
+<path d="M520 570q9-86 65-86 57 0 68 86" fill="#f1b84b"/>
+<path d="M535 510q-24 18-41 42" stroke="#bd8060" stroke-width="20" fill="none" stroke-linecap="round"/>
+<!-- connecting arrows -->
+<path d="M570 270q65 0 115-35" stroke="#55a6a2" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="13 16"/>
+<path d="M674 227l15 8-13 16" stroke="#55a6a2" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#28646a">Comunicação clara • Registo responsável • Continuidade dos cuidados</text>
+</svg>
