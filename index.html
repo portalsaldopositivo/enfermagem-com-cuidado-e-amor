@@ -19,6 +19,19 @@
     .quiz{background:white;border:1px solid var(--line);border-radius:24px;padding:27px;box-shadow:var(--shadow)}.quiz-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.8rem;font-weight:800;text-transform:uppercase}.quiz h3{font-size:1.25rem;margin:14px 0 18px}.option{display:block;width:100%;text-align:left;background:#f8fbfb;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:9px 0;cursor:pointer;color:var(--ink)}.option:hover{border-color:var(--teal)}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#35a477;background:#eaf8f1}.option.wrong{border-color:#dc7777;background:#fff0f0}.feedback{font-size:.92rem;font-weight:700;margin-top:12px;min-height:28px}.small-note{font-size:.8rem;color:var(--muted)}
     .newsletter{background:linear-gradient(115deg,#075e68,#0a8993);color:white;border-radius:28px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:30px}.newsletter h2{margin:0 0 6px;font-size:1.8rem}.newsletter p{margin:0;color:#d5f0f0}.newsletter .btn{background:white;color:var(--teal-dark);white-space:nowrap}
     footer{background:#123940;color:#d8e9eb;padding:48px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{font-size:1.15rem;font-weight:850;color:white}.footer-grid p{color:#b5cdd0;max-width:360px;font-size:.9rem}.footer-grid h4{color:white;margin:0 0 12px}.footer-links{display:grid;gap:8px;font-size:.9rem;color:#c0d6d8}.footer-links a:hover{color:white}.copyright{border-top:1px solid #ffffff20;margin-top:32px;padding-top:18px;font-size:.8rem;color:#a9c4c7;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+    .featured-tools{background:linear-gradient(135deg,#f0f9f9,#f4f7ff)}
+    .featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .featured-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 8px 26px rgba(18,73,82,.06);transition:transform .2s,box-shadow .2s}
+    .featured-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .featured-card .feature-icon{margin-bottom:14px}
+    .featured-card h3{margin:0 0 8px;font-size:1.18rem;color:#17464e}
+    .featured-card p{color:var(--muted);font-size:.93rem;margin:0 0 17px}
+    .featured-card .arrow{margin-top:auto}
+    .featured-card .mini-warning{font-size:.78rem;color:#805000;background:#fff7e7;border-radius:9px;padding:9px 11px;margin:0 0 15px}
+    @media(max-width:850px){.featured-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.featured-grid{grid-template-columns:1fr}.featured-card{padding:21px}}
+
     .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
     .portal-card{position:relative;overflow:hidden;padding:30px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 8px 28px rgba(18,73,82,.06);display:flex;flex-direction:column;min-width:0}
     .portal-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-92px;top:-105px;background:#e8f7f8;z-index:0}
@@ -125,6 +138,37 @@
         <p class="section-footnote">Os conteúdos são educativos e respeitam os limites de formação, competência e regulamentação de cada profissão.</p>
       </div>
     </section>
+
+    <section class="featured-tools" id="acessos-rapidos">
+      <div class="wrap">
+        <div class="section-head">
+          <div><span class="kicker">Acesso rápido</span><h2>Ferramentas e oportunidades em destaque</h2></div>
+          <p>Encontre rapidamente recursos para praticar, estudar e preparar o seu percurso profissional.</p>
+        </div>
+        <div class="featured-grid">
+          <a class="featured-card" href="ferramentas/calculadora-de-medicamentos.html">
+            <span class="feature-icon">🧮</span><span class="tag">Ferramenta educativa</span>
+            <h3>Calculadora de Medicamentos</h3>
+            <p>Pratique exercícios de dose e volume, cálculo matemático por peso e gotas por minuto, com fórmulas explicadas.</p>
+            <span class="mini-warning">Uso exclusivamente educativo. Não utilizar para medicar pessoas; requer acompanhamento de profissional competente.</span>
+            <span class="arrow">Abrir calculadora →</span>
+          </a>
+          <a class="featured-card" href="ferramentas/">
+            <span class="feature-icon">📚</span><span class="tag">Apoio ao estudo</span>
+            <h3>Ferramentas de estudo</h3>
+            <p>Aceda ao organizador semanal, checklist de aprendizagem e outros recursos para organizar os seus estudos.</p>
+            <span class="arrow">Ver todas as ferramentas →</span>
+          </a>
+          <a class="featured-card" href="estudantes/#candidaturas">
+            <span class="feature-icon">📝</span><span class="tag">Carreira na saúde</span>
+            <h3>Currículos e candidaturas</h3>
+            <p>Aprenda a organizar a sua formação, competências e experiência e prepare candidaturas profissionais na área da saúde.</p>
+            <span class="arrow">Explorar currículos →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="highlight active-learning" id="aprender">
       <div class="wrap active-learning-grid">
         <div class="active-learning-copy">
