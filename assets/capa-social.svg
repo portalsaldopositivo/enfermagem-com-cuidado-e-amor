@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9fbfa"/><stop offset=".55" stop-color="#f5fbff"/><stop offset="1" stop-color="#d5eeee"/></linearGradient>
+ <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#18b4b5"/><stop offset="1" stop-color="#05616d"/></linearGradient>
+ <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dceef1"/></linearGradient>
+ <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#f5c9a8"/><stop offset="1" stop-color="#c98769"/></linearGradient>
+ <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#234f67"/><stop offset="1" stop-color="#102f43"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="15"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="1200" height="630" rx="0" fill="url(#bg)"/>
+<circle cx="1000" cy="110" r="230" fill="#bfe8e7" opacity=".55"/>
+<circle cx="1080" cy="530" r="180" fill="#d5e7fb" opacity=".65"/>
+<path d="M0 520 Q250 440 480 535 T950 510 T1200 490 V630 H0Z" fill="#d8efed" opacity=".8"/>
+<g opacity=".25" fill="#6dbfc0"><circle cx="90" cy="100" r="8"/><circle cx="140" cy="150" r="5"/><circle cx="520" cy="80" r="7"/><circle cx="720" cy="560" r="9"/></g>
+<!-- brand panel -->
+<rect x="54" y="58" width="600" height="514" rx="34" fill="#fff" opacity=".78"/>
+<rect x="80" y="88" width="10" height="110" rx="5" fill="url(#teal)"/>
+<text x="116" y="126" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#087f8c">PORTAL EDUCATIVO DE SAÚDE</text>
+<text x="112" y="222" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#123940">Enfermagem</text>
+<text x="112" y="294" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#087f8c">com Cuidado</text>
+<text x="112" y="366" font-family="Arial,sans-serif" font-size="64" font-weight="800" fill="#123940">e Amor</text>
+<text x="116" y="426" font-family="Arial,sans-serif" font-size="25" fill="#48656c">Aprender, cuidar e evoluir.</text>
+<g transform="translate(115 468)">
+ <rect width="245" height="54" rx="27" fill="url(#teal)"/>
+ <text x="122" y="35" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">CONHECIMENTO • CUIDADO</text>
+</g>
+<!-- floor shadows -->
+<ellipse cx="875" cy="548" rx="235" ry="32" fill="#416d76" opacity=".22" filter="url(#shadow)"/>
+<!-- nurse behind -->
+<g>
+ <path d="M760 548 Q760 390 775 322 Q800 270 867 270 Q936 270 962 326 L990 548Z" fill="url(#navy)"/>
+ <path d="M806 306 L867 378 L928 306 L954 548 H780Z" fill="url(#coat)"/>
+ <path d="M843 311 L867 365 L891 311 L879 548 H855Z" fill="#e5f4f4"/>
+ <path d="M858 364 L867 378 L876 364 L876 548 H858Z" fill="url(#teal)"/>
+ <path d="M811 290 Q800 248 819 216 Q839 184 875 190 Q919 197 927 238 Q931 272 906 300 L894 320 L830 320Z" fill="#342b2a"/>
+ <ellipse cx="867" cy="251" rx="55" ry="67" fill="url(#skin)"/>
+ <path d="M812 246 Q805 185 858 176 Q918 171 931 226 Q906 207 884 212 Q853 217 837 238 L822 265Z" fill="#2d2929"/>
+ <path d="M835 254 Q846 247 855 254 M879 254 Q889 247 899 254" fill="none" stroke="#503a35" stroke-width="5" stroke-linecap="round"/>
+ <path d="M861 283 Q869 290 878 282" fill="none" stroke="#9d5f55" stroke-width="4" stroke-linecap="round"/>
+ <path d="M829 310 Q867 335 905 310" fill="none" stroke="#d5a080" stroke-width="3"/>
+ <path d="M796 361 Q771 377 755 422 L738 480 Q734 498 751 504 Q770 508 778 490 L817 409Z" fill="url(#coat)"/>
+ <path d="M931 361 Q956 374 974 420 L993 477 Q999 498 980 505 Q961 510 953 490 L915 409Z" fill="url(#coat)"/>
+ <circle cx="867" cy="397" r="12" fill="#f3c969"/><path d="M861 397h12M867 391v12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</g>
+<!-- nurse in front -->
+<g>
+ <path d="M924 548 Q921 404 945 336 Q968 291 1034 291 Q1102 291 1124 343 L1160 548Z" fill="url(#teal)"/>
+ <path d="M975 322 L1035 392 L1094 322 L1127 548 H944Z" fill="url(#coat)"/>
+ <path d="M1010 333 L1035 388 L1060 333 L1050 548 H1020Z" fill="#dceff0"/>
+ <path d="M1025 387 L1035 397 L1045 387 L1045 548 H1025Z" fill="url(#teal)"/>
+ <path d="M970 291 Q957 248 981 211 Q1004 178 1048 188 Q1090 197 1101 237 Q1109 278 1080 311 L1066 333 L989 329Z" fill="#202c35"/>
+ <ellipse cx="1035" cy="258" rx="58" ry="69" fill="url(#skin)"/>
+ <path d="M977 248 Q971 191 1025 178 Q1087 172 1100 232 Q1077 207 1052 211 Q1013 211 989 251 L985 273Z" fill="#202c35"/>
+ <path d="M1002 259 Q1012 252 1022 259 M1050 259 Q1061 252 1071 259" fill="none" stroke="#49342e" stroke-width="5" stroke-linecap="round"/>
+ <path d="M1026 289 Q1036 297 1047 288" fill="none" stroke="#9d5f55" stroke-width="4" stroke-linecap="round"/>
+ <path d="M1000 316 Q1035 338 1070 316" fill="none" stroke="#d5a080" stroke-width="3"/>
+ <path d="M966 366 Q938 379 925 426 L910 478 Q906 499 925 504 Q944 509 951 488 L987 413Z" fill="url(#coat)"/>
+ <path d="M1100 365 Q1128 382 1145 427 L1167 478 Q1174 499 1154 506 Q1135 511 1127 490 L1088 414Z" fill="url(#coat)"/>
+ <circle cx="1035" cy="412" r="13" fill="#f3c969"/><path d="M1029 412h12M1035 406v12" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+ <!-- stethoscope -->
+ <path d="M1001 348 Q991 411 1023 425 Q1056 437 1071 400 L1071 383" fill="none" stroke="#31596a" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="1071" cy="380" r="10" fill="#f3c969" stroke="#31596a" stroke-width="4"/>
+</g>
+<!-- medical plus floating -->
+<g transform="translate(706 158)">
+ <circle r="48" fill="#fff" opacity=".88"/>
+ <rect x="-8" y="-28" width="16" height="56" rx="5" fill="url(#teal)"/>
+ <rect x="-28" y="-8" width="56" height="16" rx="5" fill="url(#teal)"/>
+</g>
+<g transform="translate(1125 135)">
+ <circle r="31" fill="#fff" opacity=".8"/>
+ <path d="M-12 0h24M0-12v24" stroke="#0b8790" stroke-width="8" stroke-linecap="round"/>
+</g>
+</svg>
