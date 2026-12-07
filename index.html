@@ -58,6 +58,19 @@
     @media(max-width:560px){.atlas-shortcuts{gap:9px}.atlas-shortcut{min-height:155px;padding:13px}.atlas-shortcut strong{font-size:.88rem}.atlas-shortcut small{font-size:.76rem}}
 
 
+
+    .tools-card:after{background:#e8f7f8}
+    .home-tool-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 18px}
+    .home-tool-tile{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:190px;padding:15px;background:#f8fcfc;border:1px solid var(--line);border-radius:16px;text-decoration:none;transition:border-color .2s,transform .2s}
+    .home-tool-tile:hover{border-color:#91c9ca;transform:translateY(-3px)}
+    .home-tool-icon{font-size:1.8rem;margin-bottom:10px}
+    .home-tool-tile strong{font-size:.92rem;line-height:1.25;color:#17464e}
+    .home-tool-tile small{font-size:.8rem;line-height:1.45;color:var(--muted);margin:7px 0 12px}
+    .home-tool-action{font-size:.8rem;font-weight:850;color:var(--teal);margin-top:auto}
+    .tools-card .portal-action{margin-top:auto}
+    @media(max-width:850px){.home-tool-tiles{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.home-tool-tiles{grid-template-columns:1fr 1fr}.home-tool-tile{min-height:165px;padding:12px}.home-tool-tile strong{font-size:.84rem}.home-tool-tile small{font-size:.74rem}}
+
     .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
     .portal-card{position:relative;overflow:hidden;padding:30px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 8px 28px rgba(18,73,82,.06);display:flex;flex-direction:column;min-width:0}
     .portal-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-92px;top:-105px;background:#e8f7f8;z-index:0}
@@ -186,6 +199,22 @@
         </div>
         <div class="portal-grid">
           
+          <article class="portal-card tools-card" id="ferramentas-destaque">
+            <div class="portal-card-top"><span class="portal-icon">🧰</span><span class="portal-label">Recursos práticos</span></div>
+            <h3>Ferramentas e oportunidades</h3>
+            <p>Utilize recursos educativos para praticar cálculos e organizar as suas sessões de estudo.</p>
+            <div class="home-tool-tiles">
+              <a class="home-tool-tile" href="ferramentas/calculadora-de-medicamentos.html">
+                <span class="home-tool-icon">🧮</span><strong>Calculadora de Medicamentos</strong>
+                <small>Exercícios matemáticos para estudo.</small><span class="home-tool-action">Abrir calculadora →</span>
+              </a>
+              <a class="home-tool-tile" href="ferramentas/#checklist-estudo">
+                <span class="home-tool-icon">☑️</span><strong>Checklist de Estudo</strong>
+                <small>Organize e acompanhe cada sessão.</small><span class="home-tool-action">Abrir checklist →</span>
+              </a>
+            </div>
+            <a class="portal-action" href="ferramentas/">Ver todas as ferramentas <span aria-hidden="true">↗</span></a>
+          </article>
           <article class="portal-card career-card" id="carreira">
             <div class="portal-card-top"><span class="portal-icon">🌱</span><span class="portal-label">Desenvolvimento profissional</span></div>
             <h3>Construir uma carreira na Saúde</h3>
@@ -214,29 +243,6 @@
       </div>
     </section>
 
-    <section class="featured-tools" id="acessos-rapidos">
-      <div class="wrap">
-        <div class="section-head">
-          <div><span class="kicker">Acesso rápido</span><h2>Ferramentas e oportunidades em destaque</h2></div>
-          <p>Encontre rapidamente recursos para praticar, estudar e preparar o seu percurso profissional.</p>
-        </div>
-        <div class="featured-grid">
-          <a class="featured-card" href="ferramentas/calculadora-de-medicamentos.html">
-            <span class="feature-icon">🧮</span><span class="tag">Ferramenta educativa</span>
-            <h3>Calculadora de Medicamentos</h3>
-            <p>Pratique exercícios de dose e volume, cálculo matemático por peso e gotas por minuto, com fórmulas explicadas.</p>
-            <span class="mini-warning">Uso exclusivamente educativo. Não utilizar para medicar pessoas; requer acompanhamento de profissional competente.</span>
-            <span class="arrow">Abrir calculadora →</span>
-          </a>
-          <a class="featured-card" href="ferramentas/#checklist-estudo">
-            <span class="feature-icon">☑️</span><span class="tag">Organização pessoal</span>
-            <h3>Checklist de estudo</h3>
-            <p>Organize cada sessão, acompanhe as etapas concluídas e identifique o que ainda precisa de rever.</p>
-            <span class="arrow">Abrir checklist →</span>
-          </a>
-        </div>
-      </div>
-    </section>
     <section id="sobre" class="about-portal">
       <div class="wrap">
         <div class="section-head">
