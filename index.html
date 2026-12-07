@@ -39,8 +39,19 @@
     .portal-action{margin-top:auto;display:inline-flex;align-items:center;gap:9px;align-self:flex-start;padding:12px 16px;background:var(--teal);color:white;border-radius:12px;font-weight:800;font-size:.9rem}
     .portal-action:hover{background:var(--teal-dark)}
     .section-footnote{margin:17px 2px 0;color:var(--muted);font-size:.8rem}
-    @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
-    @media(max-width:580px){.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
+    .active-learning-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:48px;align-items:center}
+    .active-learning-copy .kicker{display:inline-block;margin-bottom:7px}
+    .active-learning-copy h2{font-size:clamp(2.25rem,4vw,3.15rem);line-height:1.05;letter-spacing:-1.4px;margin:4px 0 12px;color:#123940}
+    .active-learning-copy p{max-width:390px;color:var(--muted);margin:0 0 22px;font-size:1rem}
+    .active-learning-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .learning-step{min-width:0;min-height:150px;padding:20px 16px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+    .learning-step:hover{transform:translateY(-4px);border-color:#9acfd0}
+    .learning-step span{font-size:.76rem;font-weight:900;color:var(--teal);margin-bottom:auto}
+    .learning-step strong{font-size:1.08rem;line-height:1.2;color:#17464e}
+    .learning-step small{font-size:.82rem;color:var(--muted)}
+    .step-quizzes span{color:#5576b7}.step-articles span{color:#b17b19}
+    @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.active-learning-grid{grid-template-columns:1fr;gap:25px}.active-learning-copy p{max-width:620px}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
+    @media(max-width:580px){.active-learning-steps{gap:9px}.learning-step{min-height:128px;padding:15px 11px}.learning-step strong{font-size:.96rem}.learning-step small{font-size:.75rem}.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
   </style>
 </head>
 <body>
@@ -106,10 +117,19 @@
         <p class="section-footnote">Os conteúdos são educativos e respeitam os limites de formação, competência e regulamentação de cada profissão.</p>
       </div>
     </section>
-    <section class="highlight" id="aprender">
-      <div class="wrap highlight-grid">
-        <div><span class="kicker">Aprendizagem activa</span><h2 style="font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1px;margin:9px 0 12px">Mais do que memorizar: compreender para cuidar.</h2><p style="color:var(--muted)">Os casos clínicos e exercícios ajudam a relacionar teoria e prática. O objectivo é aprender a observar, formular hipóteses e justificar escolhas com base em informação fiável.</p><ul class="checklist"><li>Estudar situações de forma estruturada</li><li>Rever sinais, sintomas e conceitos essenciais</li><li>Aprender com explicações, não apenas com respostas</li></ul><a class="btn btn-primary" href="casos-clinicos/">Explorar casos de estudo →</a></div>
-        <div class="highlight-panel"><span class="tag">Para estudar</span><h3>Uma comunidade que aprende continuamente</h3><p>Conteúdos pensados para apoiar o estudo e incentivar uma prática informada, ética e humanizada.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div style="background:#edf8f8;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:var(--teal)">01</strong><br><b>Estudar</b><br><small class="small-note">Rever conceitos</small></div><div style="background:#f0f4ff;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#5576b7">02</strong><br><b>Reflectir</b><br><small class="small-note">Analisar situações</small></div><div style="background:#fff6e5;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#b17b19">03</strong><br><b>Praticar</b><br><small class="small-note">Testar conhecimentos</small></div><div style="background:#fceef1;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#b65f79">04</strong><br><b>Evoluir</b><br><small class="small-note">Aprender sempre</small></div></div></div>
+    <section class="highlight active-learning" id="aprender">
+      <div class="wrap active-learning-grid">
+        <div class="active-learning-copy">
+          <span class="kicker">Aprendizagem activa</span>
+          <h2>Aprender fazendo.</h2>
+          <p>Explore, pratique e aprofunde conhecimentos com recursos pensados para a aprendizagem em saúde.</p>
+          <a class="btn btn-primary" href="artigos/">Começar a aprender <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="active-learning-steps" aria-label="Percurso de aprendizagem">
+          <a class="learning-step step-cases" href="casos-clinicos/"><span>01</span><strong>Explorar</strong><small>Casos clínicos</small></a>
+          <a class="learning-step step-quizzes" href="questionarios/"><span>02</span><strong>Praticar</strong><small>Questionários</small></a>
+          <a class="learning-step step-articles" href="artigos/"><span>03</span><strong>Aprofundar</strong><small>Artigos</small></a>
+        </div>
       </div>
     </section>
     <section id="sobre" style="padding-top:10px">
