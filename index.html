@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#087f8c">
-  <meta name="description" content="Enfermagem com Cuidado e Amor: conteúdos educativos, casos clínicos, questionários e recursos para estudantes, profissionais de enfermagem e comunidade.">
+  <meta name="description" content="Enfermagem com Cuidado e Amor: conteúdos educativos e científicos, aprendizagem, desenvolvimento profissional e recursos para estudantes e profissionais de saúde.">
   <title>Enfermagem com Cuidado e Amor | Aprender, cuidar e evoluir</title>
   <style>
     :root{--teal:#087f8c;--teal-dark:#075e68;--aqua:#e8f7f8;--blue:#eaf3ff;--ink:#18343b;--muted:#61777d;--line:#dce9eb;--white:#fff;--gold:#f3c969;--shadow:0 16px 42px rgba(18,73,82,.09);--radius:22px}
@@ -18,7 +18,28 @@
     .quiz{background:white;border:1px solid var(--line);border-radius:24px;padding:27px;box-shadow:var(--shadow)}.quiz-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.8rem;font-weight:800;text-transform:uppercase}.quiz h3{font-size:1.25rem;margin:14px 0 18px}.option{display:block;width:100%;text-align:left;background:#f8fbfb;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:9px 0;cursor:pointer;color:var(--ink)}.option:hover{border-color:var(--teal)}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#35a477;background:#eaf8f1}.option.wrong{border-color:#dc7777;background:#fff0f0}.feedback{font-size:.92rem;font-weight:700;margin-top:12px;min-height:28px}.small-note{font-size:.8rem;color:var(--muted)}
     .newsletter{background:linear-gradient(115deg,#075e68,#0a8993);color:white;border-radius:28px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:30px}.newsletter h2{margin:0 0 6px;font-size:1.8rem}.newsletter p{margin:0;color:#d5f0f0}.newsletter .btn{background:white;color:var(--teal-dark);white-space:nowrap}
     footer{background:#123940;color:#d8e9eb;padding:48px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{font-size:1.15rem;font-weight:850;color:white}.footer-grid p{color:#b5cdd0;max-width:360px;font-size:.9rem}.footer-grid h4{color:white;margin:0 0 12px}.footer-links{display:grid;gap:8px;font-size:.9rem;color:#c0d6d8}.footer-links a:hover{color:white}.copyright{border-top:1px solid #ffffff20;margin-top:32px;padding-top:18px;font-size:.8rem;color:#a9c4c7;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:850px){.hero-grid,.highlight-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
+    .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .portal-card{position:relative;overflow:hidden;padding:30px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 8px 28px rgba(18,73,82,.06);display:flex;flex-direction:column;min-width:0}
+    .portal-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-92px;top:-105px;background:#e8f7f8;z-index:0}
+    .career-card:after{background:#eef3ff}
+    .portal-card>*{position:relative;z-index:1}
+    .portal-card-top{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+    .portal-icon{width:52px;height:52px;border-radius:17px;background:#e8f7f8;display:grid;place-items:center;font-size:25px}
+    .career-card .portal-icon{background:#edf3ff}
+    .portal-label{font-size:.76rem;text-transform:uppercase;letter-spacing:.8px;font-weight:850;color:var(--teal)}
+    .portal-card h3{font-size:1.55rem;line-height:1.2;letter-spacing:-.5px;margin:0 0 10px;color:#173d44}
+    .portal-card>p{color:var(--muted);margin:0 0 20px;max-width:520px}
+    .portal-links{display:grid;gap:0;border-top:1px solid var(--line);margin-bottom:22px}
+    .portal-links a{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.91rem;font-weight:650;color:#365b62}
+    .portal-links a span{color:var(--teal);font-weight:850}
+    .portal-links a:hover{color:var(--teal)}
+    .career-topics{display:grid;gap:12px;margin:2px 0 24px}
+    .career-topics>div{display:flex;align-items:flex-start;gap:12px;color:#45636a;font-size:.91rem}
+    .career-topics b{flex:0 0 31px;height:31px;display:grid;place-items:center;border-radius:10px;background:#edf3ff;color:#5474ae;font-size:.76rem}
+    .portal-action{margin-top:auto;display:inline-flex;align-items:center;gap:9px;align-self:flex-start;padding:12px 16px;background:var(--teal);color:white;border-radius:12px;font-weight:800;font-size:.9rem}
+    .portal-action:hover{background:var(--teal-dark)}
+    .section-footnote{margin:17px 2px 0;color:var(--muted);font-size:.8rem}
+    @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
     @media(max-width:580px){.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
   </style>
 </head>
@@ -28,7 +49,7 @@
     <div class="wrap nav">
       <a class="brand" href="#inicio" aria-label="Enfermagem com Cuidado e Amor - início"><span class="brandmark">✚</span><span>Enfermagem com<br><strong>Cuidado e Amor</strong><small>Aprender • Cuidar • Evoluir</small></span></a>
       <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
-        <a href="#inicio">Início</a><a href="#conteudos">Conteúdos</a><a href="#casos">Casos clínicos</a><a href="#questionario">Questionários</a><a href="#sobre">Sobre</a>
+        <a href="#inicio">Início</a><a href="#aprender">Aprender</a><a href="#carreira">Carreira na Saúde</a><a href="artigos/">Artigos</a><a href="#sobre">Sobre</a>
       </nav>
       <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navlinks">☰ Menu</button>
     </div>
@@ -49,37 +70,46 @@
       </div>
     </section>
     <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><b>📘</b> Aprendizagem acessível</div><div class="trust-item"><b>🩺</b> Informação responsável</div><div class="trust-item"><b>🤝</b> Cuidado com humanidade</div></div></div>
-    <section id="conteudos">
+    <section id="conteudos" class="portal-areas">
       <div class="wrap">
-        <div class="section-head"><div><span class="kicker">Explore o portal</span><h2>Aprenda ao seu ritmo</h2></div><p>Encontre materiais para reforçar conhecimentos, rever conceitos e desenvolver o pensamento crítico na área da saúde.</p></div>
-        <div class="cards">
-          <article class="feature"><div class="feature-icon">📚</div><h3>Artigos educativos</h3><p>Explicações e conteúdos sobre fundamentos de enfermagem, saúde, prevenção e práticas de cuidado.</p><a class="arrow" href="artigos/">Ver artigos →</a></article>
-          <article class="feature"><div class="feature-icon">🩺</div><h3>Casos clínicos</h3><p>Situações de aprendizagem para exercitar observação, raciocínio clínico e tomada de decisão.</p><a class="arrow" href="casos-clinicos/">Explorar casos →</a></article>
-          <article class="feature"><div class="feature-icon">✍️</div><h3>Questionários</h3><p>Teste os teus conhecimentos com perguntas de escolha múltipla e explicações educativas.</p><a class="arrow" href="questionarios/">Praticar agora →</a></article>
-          <article class="feature"><div class="feature-icon">🧰</div><h3>Ferramentas de estudo</h3><p>Recursos de apoio, listas de verificação e materiais para organizar a aprendizagem.</p><a class="arrow" href="ferramentas/">Ver ferramentas →</a></article>
-          <article class="feature"><div class="feature-icon">❤️</div><h3>Saúde e prevenção</h3><p>Informação geral para promover hábitos saudáveis e literacia em saúde na comunidade.</p><a class="arrow" href="saude-e-prevencao/">Saber mais →</a></article>
-          <article class="feature"><div class="feature-icon">🎓</div><h3>Estudantes e carreira</h3><p>Orientações de estudo, competências profissionais e desenvolvimento na área da enfermagem.</p><a class="arrow" href="estudantes/">Descobrir →</a></article>
+        <div class="section-head">
+          <div><span class="kicker">Explore o portal</span><h2>Conhecimento para aprender e evoluir</h2></div>
+          <p>Um espaço organizado para estudar, aprofundar conhecimentos e desenvolver uma carreira na área da saúde.</p>
         </div>
+        <div class="portal-grid">
+          <article class="portal-card learning-card">
+            <div class="portal-card-top"><span class="portal-icon">📘</span><span class="portal-label">Área de aprendizagem</span></div>
+            <h3>Aprender e cuidar melhor</h3>
+            <p>Conteúdos educativos e científicos, exercícios e recursos para reforçar conhecimentos em enfermagem e saúde.</p>
+            <div class="portal-links">
+              <a href="artigos/">Artigos educativos e científicos <span>→</span></a>
+              <a href="casos-clinicos/">Casos clínicos para estudo <span>→</span></a>
+              <a href="questionarios/">Questionários e exercícios <span>→</span></a>
+              <a href="ferramentas/">Materiais e ferramentas de estudo <span>→</span></a>
+              <a href="saude-e-prevencao/">Saúde e prevenção <span>→</span></a>
+            </div>
+            <a class="portal-action" href="artigos/">Explorar aprendizagem <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="portal-card career-card" id="carreira">
+            <div class="portal-card-top"><span class="portal-icon">🌱</span><span class="portal-label">Desenvolvimento profissional</span></div>
+            <h3>Construir uma carreira na Saúde</h3>
+            <p>Orientações para estudantes e profissionais: desde o primeiro currículo até à descoberta de diferentes caminhos profissionais.</p>
+            <div class="career-topics">
+              <div><b>01</b><span>Currículos, candidaturas e entrevistas</span></div>
+              <div><b>02</b><span>Estágios, competências e crescimento profissional</span></div>
+              <div><b>03</b><span>Empreendedorismo e trabalho independente na saúde</span></div>
+              <div><b>04</b><span>Possibilidades de rendimento para além dos hospitais e clínicas</span></div>
+            </div>
+            <a class="portal-action" href="estudantes/">Explorar carreira na saúde <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="section-footnote">Os conteúdos são educativos e respeitam os limites de formação, competência e regulamentação de cada profissão.</p>
       </div>
     </section>
-    <section class="highlight" id="casos">
+    <section class="highlight" id="aprender">
       <div class="wrap highlight-grid">
-        <div><span class="kicker">Aprendizagem activa</span><h2 style="font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1px;margin:9px 0 12px">Mais do que memorizar: compreender para cuidar.</h2><p style="color:var(--muted)">Os casos clínicos e exercícios ajudam a relacionar teoria e prática. O objectivo é aprender a observar, formular hipóteses e justificar escolhas com base em informação fiável.</p><ul class="checklist"><li>Estudar situações de forma estruturada</li><li>Rever sinais, sintomas e conceitos essenciais</li><li>Aprender com explicações, não apenas com respostas</li></ul><a class="btn btn-primary" href="casos-clinicos/">Ver casos de estudo →</a></div>
+        <div><span class="kicker">Aprendizagem activa</span><h2 style="font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.15;letter-spacing:-1px;margin:9px 0 12px">Mais do que memorizar: compreender para cuidar.</h2><p style="color:var(--muted)">Os casos clínicos e exercícios ajudam a relacionar teoria e prática. O objectivo é aprender a observar, formular hipóteses e justificar escolhas com base em informação fiável.</p><ul class="checklist"><li>Estudar situações de forma estruturada</li><li>Rever sinais, sintomas e conceitos essenciais</li><li>Aprender com explicações, não apenas com respostas</li></ul><a class="btn btn-primary" href="casos-clinicos/">Explorar casos de estudo →</a></div>
         <div class="highlight-panel"><span class="tag">Para estudar</span><h3>Uma comunidade que aprende continuamente</h3><p>Conteúdos pensados para apoiar o estudo e incentivar uma prática informada, ética e humanizada.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div style="background:#edf8f8;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:var(--teal)">01</strong><br><b>Estudar</b><br><small class="small-note">Rever conceitos</small></div><div style="background:#f0f4ff;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#5576b7">02</strong><br><b>Reflectir</b><br><small class="small-note">Analisar situações</small></div><div style="background:#fff6e5;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#b17b19">03</strong><br><b>Praticar</b><br><small class="small-note">Testar conhecimentos</small></div><div style="background:#fceef1;border-radius:15px;padding:16px"><strong style="font-size:1.5rem;color:#b65f79">04</strong><br><b>Evoluir</b><br><small class="small-note">Aprender sempre</small></div></div></div>
-      </div>
-    </section>
-    <section id="questionario">
-      <div class="wrap">
-        <div class="section-head"><div><span class="kicker">Desafio rápido</span><h2>Vamos testar os teus conhecimentos?</h2></div><p>Responde à pergunta e consulta a explicação. Este exercício é educativo e não substitui formação prática supervisionada.</p></div>
-        <div class="quiz">
-          <div class="quiz-top"><span>Fundamentos de enfermagem</span><span>Pergunta 1 de 1</span></div>
-          <h3>Qual é uma das principais finalidades da higiene das mãos nos cuidados de saúde?</h3>
-          <button class="option" data-answer="wrong">A. Substituir todos os outros equipamentos de protecção individual.</button>
-          <button class="option" data-answer="correct">B. Reduzir a transmissão de microrganismos e prevenir infecções.</button>
-          <button class="option" data-answer="wrong">C. Eliminar a necessidade de limpeza do ambiente.</button>
-          <div class="feedback" id="quizFeedback" aria-live="polite"></div>
-          <p class="small-note">Selecciona uma resposta para veres a explicação.</p>
-        </div>
       </div>
     </section>
     <section id="sobre" style="padding-top:10px">
@@ -90,7 +120,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div><div class="footer-brand">✚ Enfermagem com Cuidado e Amor</div><p>Um espaço educativo dedicado à partilha responsável de conhecimentos sobre enfermagem e saúde.</p></div>
-        <div><h4>Explorar</h4><div class="footer-links"><a href="artigos/">Artigos</a><a href="casos-clinicos/">Casos clínicos</a><a href="questionarios/">Questionários</a><a href="ferramentas/">Ferramentas de estudo</a></div></div>
+        <div><h4>Explorar</h4><div class="footer-links"><a href="#aprender">Aprender</a><a href="artigos/">Artigos</a><a href="casos-clinicos/">Casos clínicos</a><a href="questionarios/">Questionários</a><a href="#carreira">Carreira na Saúde</a></div></div>
         <div><h4>Informações</h4><div class="footer-links"><a href="sobre/">Sobre o portal</a><a href="contactos/">Contactos</a><a href="privacidade/">Política de privacidade</a><a href="termos/">Termos de utilização</a><a href="aviso-medico/">Aviso médico</a></div></div>
       </div>
       <div class="copyright"><span>© <span id="year"></span> Enfermagem com Cuidado e Amor. Todos os direitos reservados.</span><span>Informação educativa • Cuidado responsável</span></div>
