@@ -7,17 +7,13 @@
   <meta name="theme-color" content="#087f8c">
   <title>Gestão de artigos | Enfermagem com Cuidado e Amor</title>
   <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f2f8f8;color:#18343b;font:16px/1.5 system-ui,sans-serif}.panel{width:min(520px,calc(100% - 32px));padding:32px;background:white;border:1px solid #dce9eb;border-radius:22px;box-shadow:0 14px 40px #174b5312;text-align:center}.mark{width:58px;height:58px;margin:0 auto 15px;display:grid;place-items:center;border-radius:18px;background:#e5f7f5;color:#087f8c;font-size:30px}.panel h1{font-size:1.45rem;margin:0 0 8px}.panel p{color:#60777d;margin:0 0 18px}.panel a{display:inline-block;color:#087f8c;font-weight:750;text-decoration:none}.panel small{display:block;margin-top:22px;color:#789096}
+    html,body,#nc-root{min-height:100%;margin:0}
+    body{background:#f4f9fa}
+    #loading{font:16px/1.5 system-ui,sans-serif;color:#426068;text-align:center;padding:48px 18px}
   </style>
 </head>
 <body>
-  <main class="panel">
-    <div class="mark" aria-hidden="true">✚</div>
-    <h1>Gestão de artigos</h1>
-    <p>Área privada de edição e publicação do portal Enfermagem com Cuidado e Amor.</p>
-    <a href="../artigos/">Voltar à biblioteca pública</a>
-    <small>O acesso ao editor é protegido pela autenticação da sua conta Decap Turbo.</small>
-  </main>
-  <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <div id="nc-root"><div id="loading">A carregar o editor de artigos…</div></div>
+  <script defer src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 </body>
 </html>
