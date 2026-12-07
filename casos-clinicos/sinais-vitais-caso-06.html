@@ -5,4 +5,23 @@
 <section class="panel"><h2>Pergunta para reflexão</h2><p><strong>Qual é a atitude mais adequada para obter uma avaliação mais fiável?</strong></p><div id="options"><button class="option" data-c="1">A. Observar e contar os movimentos respiratórios durante um minuto completo, sobretudo por parecerem irregulares, e comunicar qualquer alteração relevante à supervisora.</button><button class="option" data-c="0">B. Contar sempre durante 15 segundos e multiplicar por quatro, mesmo quando o ritmo é irregular.</button><button class="option" data-c="0">C. Registar apenas que a pessoa está a respirar depressa, sem contar nem comunicar.</button></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
 <section class="panel"><h2>Porque esta resposta é mais segura?</h2><ul><li>Observar frequência, ritmo, profundidade e esforço respiratório.</li><li>Evitar induzir mudanças na respiração da pessoa durante a observação, sempre que possível.</li><li>Registar o valor, o horário e as condições relevantes.</li><li>Comunicar prontamente alterações preocupantes, respeitando a supervisão e o protocolo.</li></ul><p>A contagem durante um minuto completo permite considerar melhor as variações do ritmo. A frequência deve ser interpretada juntamente com o esforço respiratório, o estado geral e os valores anteriores.</p></section>
 <div class="note"><strong>Importante:</strong> Se houver dificuldade respiratória, alteração da consciência ou deterioração rápida, a equipa responsável deve ser alertada de imediato e devem ser activados os procedimentos de emergência locais. Este exercício é educativo, não substitui formação, supervisão, avaliação clínica nem protocolos da instituição.</div><p><strong>Para aprofundar:</strong> <a href="../artigos/sinais-vitais-guia-estudo.html">consultar o guia de estudo sobre sinais vitais</a>.</p><p><a class="back" href="./">← Voltar aos casos clínicos</a></p></main>
-<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A contagem durante um minuto completo permite considerar melhor as variações do ritmo. A frequência deve ser interpretada juntamente com o esforço respiratório, o estado geral e os valores anteriores.':'Não é a opção mais segura. A resposta adequada é A: Observar e contar os movimentos respiratórios durante um minuto completo, sobretudo por parecerem irregulares, e comunicar qualquer alteração relevante à supervisora.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script></body></html>
+<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A contagem durante um minuto completo permite considerar melhor as variações do ritmo. A frequência deve ser interpretada juntamente com o esforço respiratório, o estado geral e os valores anteriores.':'Não é a opção mais segura. A resposta adequada é A: Observar e contar os movimentos respiratórios durante um minuto completo, sobretudo por parecerem irregulares, e comunicar qualquer alteração relevante à supervisora.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script><script>
+/* Depois da escolha, mostrar a letra e o texto integral da opção correcta. */
+document.addEventListener('click',function(event){
+ const chosen=event.target.closest('.option,.opt');
+ if(!chosen)return;
+ const correct=document.querySelector('.option.good,.opt.good');
+ const feedback=document.getElementById('feedback');
+ if(!correct||!feedback)return;
+ const previous=feedback.textContent.trim();
+ const explanation=previous
+   .replace(/^Correcto\.\s*/,'')
+   .replace(/^Não é a opção mais segura\.\s*/,'')
+   .replace(/^A resposta correcta é [A-C]\.\s*/,'');
+ feedback.style.whiteSpace='pre-line';
+ feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\n'
+   +(chosen===correct?'Correcto! ':'A opção seleccionada não está correcta. ')
+   +(explanation||'Consulte a explicação apresentada neste caso.');
+});
+</script>
+</body></html>
