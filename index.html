@@ -32,6 +32,15 @@
     @media(max-width:850px){.featured-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.featured-grid{grid-template-columns:1fr}.featured-card{padding:21px}}
 
+
+    .active-learning-grid{display:block}
+    .active-learning-copy{margin-bottom:18px}
+    .active-learning-copy .kicker{margin-bottom:5px}
+    .active-learning-copy h2{font-size:1.3rem;line-height:1.2;letter-spacing:-.5px;margin:0;color:#173d44}
+    .active-learning-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .active-learning-steps .career-tile{min-height:142px}
+    @media(max-width:560px){.active-learning-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.active-learning-steps .career-tile{min-height:132px;padding:9px}}
+
     .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
     .portal-card{position:relative;overflow:hidden;padding:30px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 8px 28px rgba(18,73,82,.06);display:flex;flex-direction:column;min-width:0}
     .portal-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-92px;top:-105px;background:#e8f7f8;z-index:0}
@@ -190,16 +199,26 @@
     <section class="highlight active-learning" id="aprender">
       <div class="wrap active-learning-grid">
         <div class="active-learning-copy">
-          <span class="kicker">Aprendizagem ativa</span>
-          <h2>Aprender fazendo.</h2>
-          <p>Escolha o formato que melhor acompanha o seu momento de estudo: leia, pratique, teste os seus conhecimentos e consulte materiais de apoio.</p>
-          <a class="btn btn-primary" href="artigos/">Ver todos os conteúdos <span aria-hidden="true">→</span></a>
+          <span class="kicker">Área de aprendizagem</span>
+          <h2>Aprender e cuidar melhor</h2>
         </div>
-        <div class="active-learning-steps" aria-label="Formas de aprender no portal">
-          <a class="learning-step step-articles" href="artigos/"><span>01 · LER</span><strong>Artigos</strong><small>Explicações e guias de estudo</small></a>
-          <a class="learning-step step-cases" href="casos-clinicos/"><span>02 · ANALISAR</span><strong>Casos clínicos</strong><small>Aplicar conhecimentos em situações de estudo</small></a>
-          <a class="learning-step step-quizzes" href="questionarios/"><span>03 · TESTAR</span><strong>Questionários</strong><small>Verificar o que já aprendeu</small></a>
-          <a class="learning-step step-resources" href="ferramentas/"><span>04 · CONSULTAR</span><strong>Recursos de estudo</strong><small>Materiais de apoio e saúde preventiva</small></a>
+        <div class="active-learning-steps" aria-label="Recursos da área de aprendizagem">
+          <a class="career-tile" href="artigos/">
+            <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de artigos e leitura"><path d="M18 19q20-8 42 4v56q-22-12-42-4z" fill="#e5f6f5" stroke="#087f8c" stroke-width="3"/><path d="M102 19q-20-8-42 4v56q22-12 42-4z" fill="#dce9ff" stroke="#5576b7" stroke-width="3"/><path d="M29 34h20M29 45h20M29 56h20M71 34h20M71 45h20M71 56h20" stroke="#7abdb8" stroke-width="3" stroke-linecap="round"/></svg>
+            <strong>Artigos e guias</strong><span>Ler conteúdos →</span>
+          </a>
+          <a class="career-tile" href="casos-clinicos/">
+            <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de caso clínico"><rect x="26" y="10" width="68" height="72" rx="9" fill="#eaf3ff" stroke="#5576b7" stroke-width="3"/><path d="M43 31h34M43 43h34M43 55h20" stroke="#5576b7" stroke-width="3" stroke-linecap="round"/><circle cx="82" cy="67" r="15" fill="#f3c969"/><path d="m75 67 5 5 9-11" fill="none" stroke="#075e68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <strong>Casos clínicos</strong><span>Explorar situações →</span>
+          </a>
+          <a class="career-tile" href="questionarios/">
+            <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de questionário"><rect x="28" y="9" width="64" height="74" rx="9" fill="#fff0c9" stroke="#d49a2b" stroke-width="3"/><path d="M43 29h34M43 43h34M43 57h21" stroke="#b98727" stroke-width="3" stroke-linecap="round"/><path d="m73 67 6 6 12-14" fill="none" stroke="#087f8c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <strong>Questionários</strong><span>Testar conhecimentos →</span>
+          </a>
+          <a class="career-tile" href="ferramentas/">
+            <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de ferramentas de estudo"><rect x="22" y="14" width="76" height="64" rx="10" fill="#e5f6f5" stroke="#087f8c" stroke-width="3"/><rect x="34" y="26" width="18" height="14" rx="3" fill="#fff"/><rect x="58" y="26" width="18" height="14" rx="3" fill="#fff"/><rect x="34" y="49" width="18" height="14" rx="3" fill="#fff"/><rect x="58" y="49" width="18" height="14" rx="3" fill="#fff"/><path d="M85 30v31M79 55h12" stroke="#d49a2b" stroke-width="4" stroke-linecap="round"/></svg>
+            <strong>Recursos de estudo</strong><span>Consultar ferramentas →</span>
+          </a>
         </div>
       </div>
     </section>
