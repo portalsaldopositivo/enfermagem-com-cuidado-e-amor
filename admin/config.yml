@@ -1,0 +1,50 @@
+backend:
+  name: turbo-github
+  turbo_site_id: "190223304"
+  branch: main
+
+locale: "pt"
+site_url: https://portalsaldopositivo.github.io/enfermagem-com-cuidado-e-amor
+display_url: https://portalsaldopositivo.github.io/enfermagem-com-cuidado-e-amor
+media_folder: "imagens/artigos"
+public_folder: "/enfermagem-com-cuidado-e-amor/imagens/artigos"
+
+collections:
+  - name: "biblioteca"
+    label: "Biblioteca de artigos"
+    files:
+      - name: "artigos"
+        label: "Artigos publicados"
+        file: "artigos/articles.json"
+        format: "json"
+        fields:
+          - label: "Artigos"
+            name: "articles"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            fields:
+              - { label: "Título", name: "title", widget: "string" }
+              - { label: "Subtítulo ou resumo", name: "description", widget: "text" }
+              - { label: "Endereço curto (slug)", name: "slug", widget: "string", hint: "Use letras minúsculas e hífen, sem espaços nem acentos. Ex.: cuidados-com-a-pele." }
+              - label: "Categoria"
+                name: "category"
+                widget: "select"
+                options:
+                  - "Fundamentos de enfermagem"
+                  - "Segurança do doente"
+                  - "Avaliação de enfermagem"
+                  - "Saúde e prevenção"
+                  - "Anatomia e fisiologia"
+                  - "Formação e carreira"
+                  - "Outros temas"
+              - { label: "Imagem de capa", name: "image", widget: "image", required: false }
+              - { label: "Texto alternativo da imagem", name: "image_alt", widget: "string", required: false }
+              - { label: "Data de publicação", name: "date", widget: "datetime", date_format: "DD/MM/YYYY", time_format: "HH:mm", format: "YYYY-MM-DDTHH:mm:ssZ" }
+              - { label: "Autor", name: "author", widget: "string", default: "Enfermagem com Cuidado e Amor" }
+              - { label: "Conteúdo do artigo", name: "body", widget: "markdown" }
+              - label: "Referências e fontes"
+                name: "references"
+                widget: "list"
+                required: false
+                field: { label: "Referência (URL ou texto)", name: "reference", widget: "string" }
+              - { label: "Nota educativa", name: "disclaimer", widget: "text", default: "Conteúdo exclusivamente educativo. Não substitui avaliação, diagnóstico ou orientação de um profissional de saúde." }
