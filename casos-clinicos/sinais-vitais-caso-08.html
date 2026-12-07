@@ -5,4 +5,23 @@
 <section class="panel"><h2>Pergunta para reflexão</h2><p><strong>Qual é a conduta mais segura?</strong></p><div id="options"><button class="option" data-c="0">A. Assumir que o número está correcto e tomar decisões apenas com base no visor.</button><button class="option" data-c="0">B. Retirar o oxímetro e ignorar a queixa, porque a leitura pode estar errada.</button><button class="option" data-c="1">C. Avaliar a pessoa e o seu estado geral, verificar o posicionamento e a qualidade do sinal, repetir a medição conforme o protocolo e comunicar imediatamente a alteração e os sintomas.</button></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
 <section class="panel"><h2>Porque esta resposta é mais segura?</h2><ul><li>Confirmar que o sensor está bem colocado e que existe sinal adequado.</li><li>Reduzir movimento e considerar factores que possam comprometer a leitura, seguindo as instruções do equipamento.</li><li>Comparar com o estado clínico, sintomas e valores anteriores.</li><li>Comunicar alterações e não atrasar a resposta quando a pessoa apresenta sinais de agravamento.</li></ul><p>A oximetria é uma estimativa e pode ser afectada por movimento, perfusão periférica, posicionamento do sensor e outros factores. O número nunca deve ser interpretado isoladamente nem sobrepor-se à avaliação da pessoa.</p></section>
 <div class="note"><strong>Importante:</strong> Uma pessoa com dificuldade respiratória, coloração anormal, confusão ou agravamento rápido precisa de avaliação urgente, independentemente de uma leitura isolada do oxímetro. Este exercício é educativo, não substitui formação, supervisão, avaliação clínica nem protocolos da instituição.</div><p><strong>Para aprofundar:</strong> <a href="../artigos/sinais-vitais-guia-estudo.html">consultar o guia de estudo sobre sinais vitais</a>.</p><p><a class="back" href="./">← Voltar aos casos clínicos</a></p></main>
-<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A oximetria é uma estimativa e pode ser afectada por movimento, perfusão periférica, posicionamento do sensor e outros factores. O número nunca deve ser interpretado isoladamente nem sobrepor-se à avaliação da pessoa.':'Não é a opção mais segura. A resposta adequada é C: Avaliar a pessoa e o seu estado geral, verificar o posicionamento e a qualidade do sinal, repetir a medição conforme o protocolo e comunicar imediatamente a alteração e os sintomas.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script></body></html>
+<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A oximetria é uma estimativa e pode ser afectada por movimento, perfusão periférica, posicionamento do sensor e outros factores. O número nunca deve ser interpretado isoladamente nem sobrepor-se à avaliação da pessoa.':'Não é a opção mais segura. A resposta adequada é C: Avaliar a pessoa e o seu estado geral, verificar o posicionamento e a qualidade do sinal, repetir a medição conforme o protocolo e comunicar imediatamente a alteração e os sintomas.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script><script>
+/* Depois da escolha, mostrar a letra e o texto integral da opção correcta. */
+document.addEventListener('click',function(event){
+ const chosen=event.target.closest('.option,.opt');
+ if(!chosen)return;
+ const correct=document.querySelector('.option.good,.opt.good');
+ const feedback=document.getElementById('feedback');
+ if(!correct||!feedback)return;
+ const previous=feedback.textContent.trim();
+ const explanation=previous
+   .replace(/^Correcto\.\s*/,'')
+   .replace(/^Não é a opção mais segura\.\s*/,'')
+   .replace(/^A resposta correcta é [A-C]\.\s*/,'');
+ feedback.style.whiteSpace='pre-line';
+ feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\n'
+   +(chosen===correct?'Correcto! ':'A opção seleccionada não está correcta. ')
+   +(explanation||'Consulte a explicação apresentada neste caso.');
+});
+</script>
+</body></html>
