@@ -5,4 +5,23 @@
 <section class="panel"><h2>Pergunta para reflexão</h2><p><strong>O que deve fazer a estudante?</strong></p><div id="options"><button class="option" data-c="0">A. Ignorar o resultado, porque a pessoa acabou de caminhar.</button><button class="option" data-c="1">B. Verificar as condições e a técnica, permitir repouso adequado quando clinicamente seguro, repetir conforme o protocolo e comunicar o resultado à profissional responsável.</button><button class="option" data-c="0">C. Concluir que a pessoa tem hipertensão e informar que precisa de medicação.</button></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
 <section class="panel"><h2>Porque esta resposta é mais segura?</h2><ul><li>Usar braçadeira adequada ao braço e equipamento em boas condições.</li><li>Sempre que possível, medir após repouso, com costas apoiadas, pés no chão e braço ao nível do coração.</li><li>Evitar conversar durante a medição e seguir as instruções do equipamento e do serviço.</li><li>Registar o valor e as condições da medição; comunicar resultados preocupantes.</li></ul><p>A técnica, o repouso, a posição, o tamanho adequado da braçadeira e o contexto podem influenciar a leitura. Um valor isolado não permite estabelecer diagnóstico.</p></section>
 <div class="note"><strong>Importante:</strong> Não se deve atrasar a avaliação urgente quando existem sintomas graves ou deterioração clínica. A interpretação e as decisões pertencem à equipa habilitada, segundo os protocolos locais. Este exercício é educativo, não substitui formação, supervisão, avaliação clínica nem protocolos da instituição.</div><p><strong>Para aprofundar:</strong> <a href="../artigos/sinais-vitais-guia-estudo.html">consultar o guia de estudo sobre sinais vitais</a>.</p><p><a class="back" href="./">← Voltar aos casos clínicos</a></p></main>
-<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A técnica, o repouso, a posição, o tamanho adequado da braçadeira e o contexto podem influenciar a leitura. Um valor isolado não permite estabelecer diagnóstico.':'Não é a opção mais segura. A resposta adequada é B: Verificar as condições e a técnica, permitir repouso adequado quando clinicamente seguro, repetir conforme o protocolo e comunicar o resultado à profissional responsável.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script></body></html>
+<script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A técnica, o repouso, a posição, o tamanho adequado da braçadeira e o contexto podem influenciar a leitura. Um valor isolado não permite estabelecer diagnóstico.':'Não é a opção mais segura. A resposta adequada é B: Verificar as condições e a técnica, permitir repouso adequado quando clinicamente seguro, repetir conforme o protocolo e comunicar o resultado à profissional responsável.';if(b.dataset.c!=='1')b.classList.add('bad')}));</script><script>
+/* Depois da escolha, mostrar a letra e o texto integral da opção correcta. */
+document.addEventListener('click',function(event){
+ const chosen=event.target.closest('.option,.opt');
+ if(!chosen)return;
+ const correct=document.querySelector('.option.good,.opt.good');
+ const feedback=document.getElementById('feedback');
+ if(!correct||!feedback)return;
+ const previous=feedback.textContent.trim();
+ const explanation=previous
+   .replace(/^Correcto\.\s*/,'')
+   .replace(/^Não é a opção mais segura\.\s*/,'')
+   .replace(/^A resposta correcta é [A-C]\.\s*/,'');
+ feedback.style.whiteSpace='pre-line';
+ feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\n'
+   +(chosen===correct?'Correcto! ':'A opção seleccionada não está correcta. ')
+   +(explanation||'Consulte a explicação apresentada neste caso.');
+});
+</script>
+</body></html>
