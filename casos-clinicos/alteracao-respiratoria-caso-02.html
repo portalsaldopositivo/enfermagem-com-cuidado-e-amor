@@ -4,6 +4,23 @@
 <section class="panel"><h2>Pergunta para reflexão</h2><p><strong>Qual é a atitude mais segura da estudante?</strong></p><div id="options"><button class="option" data-c="0">A. Esperar até à próxima ronda, porque os valores podem variar.</button><button class="option" data-c="1">B. Comunicar imediatamente a alteração à supervisora, apoiar a avaliação conforme a sua competência e seguir o protocolo da unidade.</button><button class="option" data-c="0">C. Decidir sozinha uma intervenção e só depois informar a equipa.</button></div><div class="feedback" id="feedback" aria-live="polite"></div></section>
 <section class="panel"><h2>Porque esta resposta é mais segura?</h2><ul><li>Uma mudança no padrão respiratório e no estado geral deve ser valorizada, não ignorada.</li><li>A comunicação atempada permite que a equipa responsável faça uma avaliação adequada.</li><li>A estudante deve actuar dentro do seu nível de competência e sob supervisão.</li><li>Os valores devem ser interpretados juntamente com a observação da pessoa, a qualidade da medição e o contexto clínico.</li></ul></section>
 <div class="note"><strong>Importante:</strong> num caso real, sinais de dificuldade respiratória ou deterioração rápida exigem avaliação urgente e activação dos procedimentos de emergência locais. Este exercício não ensina a tratar uma pessoa nem substitui supervisão, formação ou protocolos institucionais.</div><p><strong>Para continuar:</strong> <a href="../artigos/sinais-vitais-guia-estudo.html">rever o artigo sobre sinais vitais</a>.</p><p><a class="back" href="./">← Voltar aos casos clínicos</a></p></main><script>document.querySelectorAll('.option').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.c==='1')x.classList.add('good')});const f=document.getElementById('feedback');f.style.display='block';f.textContent=b.dataset.c==='1'?'Correcto. A estudante deve comunicar de imediato a alteração, colaborar dentro das suas competências e seguir a orientação da supervisora e os protocolos locais.':'Não é a opção mais segura. A resposta adequada é B: comunicar imediatamente à supervisora e seguir os procedimentos da unidade.';if(b.dataset.c!=='1')b.classList.add('bad')}));
-/* Mostrar sempre a opção correcta, além da explicação. */
-document.addEventListener('click',function(event){const clicked=event.target.closest('.option,.opt');if(!clicked)return;const correct=document.querySelector('.option.good,.opt.good');const feedback=document.getElementById('feedback');if(!correct||!feedback)return;const explanation=feedback.textContent.trim().replace(/^Correcto\.\s*/,'').replace(/^Não é a opção mais segura\.\s*/,'').replace(/^A resposta correcta é [A-C]\.\s*/,'');feedback.style.whiteSpace='pre-line';feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\nExplicação: '+explanation;});
-</script></body></html>
+</script><script>
+/* Depois da escolha, mostrar a letra e o texto integral da opção correcta. */
+document.addEventListener('click',function(event){
+ const chosen=event.target.closest('.option,.opt');
+ if(!chosen)return;
+ const correct=document.querySelector('.option.good,.opt.good');
+ const feedback=document.getElementById('feedback');
+ if(!correct||!feedback)return;
+ const previous=feedback.textContent.trim();
+ const explanation=previous
+   .replace(/^Correcto\.\s*/,'')
+   .replace(/^Não é a opção mais segura\.\s*/,'')
+   .replace(/^A resposta correcta é [A-C]\.\s*/,'');
+ feedback.style.whiteSpace='pre-line';
+ feedback.textContent='Resposta correcta: '+correct.textContent.trim()+'\n\n'
+   +(chosen===correct?'Correcto! ':'A opção seleccionada não está correcta. ')
+   +(explanation||'Consulte a explicação apresentada neste caso.');
+});
+</script>
+</body></html>
