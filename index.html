@@ -46,10 +46,11 @@
     .atlas-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
     .atlas-shortcut{min-width:0;min-height:166px;padding:17px 15px;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;text-decoration:none;box-shadow:0 7px 22px #174b5308;transition:transform .2s,border-color .2s}
     .atlas-shortcut:hover{transform:translateY(-4px);border-color:#91c9ca}
-    .atlas-shortcut .atlas-symbol{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;background:#e5f6f5;font-size:1.5rem;margin-bottom:12px}
-    .atlas-shortcut:nth-child(2) .atlas-symbol{background:#edf2ff}
-    .atlas-shortcut:nth-child(3) .atlas-symbol{background:#fff4dd}
-    .atlas-shortcut:nth-child(4) .atlas-symbol{background:#f2edff}
+    .atlas-shortcut .atlas-symbol{width:100%;height:82px;display:flex;align-items:center;justify-content:flex-start;border-radius:14px;background:transparent;margin-bottom:10px}
+    .atlas-shortcut .atlas-symbol svg{width:112px;height:82px;display:block;overflow:visible}
+    .atlas-shortcut:nth-child(2) .atlas-symbol{background:transparent}
+    .atlas-shortcut:nth-child(3) .atlas-symbol{background:transparent}
+    .atlas-shortcut:nth-child(4) .atlas-symbol{background:transparent}
     .atlas-shortcut strong{font-size:.95rem;line-height:1.25;color:#17464e}
     .atlas-shortcut small{font-size:.8rem;line-height:1.45;color:var(--muted);margin:6px 0 10px}
     .atlas-shortcut span:last-child{font-size:.8rem;font-weight:850;color:var(--teal);margin-top:auto}
@@ -169,10 +170,10 @@
           <p>Explore o corpo humano, compreenda os sistemas e conheça as funções dos principais órgãos através de quatro áreas de estudo.</p>
         </div>
         <div class="atlas-shortcuts">
-          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#corpo"><span class="atlas-symbol">🧍</span><strong>Atlas do Corpo Humano</strong><small>Regiões, estruturas, ossos e músculos.</small><span>Explorar estruturas →</span></a>
-          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#sistemas"><span class="atlas-symbol">🫀</span><strong>Sistemas do Corpo</strong><small>Organização e funcionamento dos sistemas.</small><span>Conhecer sistemas →</span></a>
-          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#orgaos"><span class="atlas-symbol">🧠</span><strong>Explorar Órgãos</strong><small>Localização e funções dos principais órgãos.</small><span>Ver órgãos →</span></a>
-          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#conhecimentos"><span class="atlas-symbol">📝</span><strong>Testa os Teus Conhecimentos</strong><small>Questões rápidas para rever a matéria.</small><span>Começar actividade →</span></a>
+          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#corpo"><span class="atlas-symbol"><svg viewBox="0 0 120 92" role="img" aria-label="Ilustração do corpo humano"><circle cx="60" cy="13" r="10" fill="#efc5a8" stroke="#a86f59" stroke-width="2"/><path d="M44 28Q60 22 76 28L83 58 75 65 72 88 62 88 60 66 58 88 48 88 45 65 37 58Z" fill="#e9b9a5" stroke="#a86f59" stroke-width="2"/><path d="M41 31L22 65M79 31L98 65" stroke="#a86f59" stroke-width="8" stroke-linecap="round"/><path d="M60 34C47 24 43 43 60 52C77 43 73 24 60 34Z" fill="#d96d72" stroke="#9f454d" stroke-width="1.5"/><path d="M48 55Q60 49 72 55L70 65 50 65Z" fill="#e8b84e" stroke="#b17b19" stroke-width="1.5"/></svg></span><strong>Atlas do Corpo Humano</strong><small>Regiões, estruturas, ossos e músculos.</small><span>Explorar estruturas →</span></a>
+          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#sistemas"><span class="atlas-symbol"><svg viewBox="0 0 120 92" role="img" aria-label="Ilustração dos sistemas do corpo"><path d="M60 13V38M60 38L32 66M60 38L88 66M60 38V78" stroke="#5576b7" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M60 26C43 12 36 36 60 50C84 36 77 12 60 26Z" fill="#df7b83" stroke="#a94d59" stroke-width="2"/><path d="M31 57C11 44 10 76 28 81C42 84 44 63 36 58ZM89 57C109 44 110 76 92 81C78 84 76 63 84 58Z" fill="#9bcbdc" stroke="#4d91a6" stroke-width="2"/><circle cx="60" cy="78" r="6" fill="#b88acb"/></svg></span><strong>Sistemas do Corpo</strong><small>Organização e funcionamento dos sistemas.</small><span>Conhecer sistemas →</span></a>
+          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#orgaos"><span class="atlas-symbol"><svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de órgãos humanos"><path d="M60 15C42 2 30 24 43 40C50 48 54 55 60 64C66 55 70 48 77 40C90 24 78 2 60 15Z" fill="#df7b83" stroke="#a94d59" stroke-width="2"/><path d="M36 53C22 43 14 63 24 76C34 87 47 76 44 64ZM84 53C98 43 106 63 96 76C86 87 73 76 76 64Z" fill="#9bcbdc" stroke="#4d91a6" stroke-width="2"/><path d="M49 61Q60 55 71 61L69 79 51 79Z" fill="#e8b84e" stroke="#b17b19" stroke-width="2"/></svg></span><strong>Explorar Órgãos</strong><small>Localização e funções dos principais órgãos.</small><span>Ver órgãos →</span></a>
+          <a class="atlas-shortcut" href="atlas-anatomia-fisiologia/#conhecimentos"><span class="atlas-symbol"><svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de questionário de conhecimentos"><rect x="27" y="8" width="66" height="76" rx="9" fill="#fff" stroke="#5576b7" stroke-width="3"/><path d="M42 28h35M42 42h35M42 56h20" stroke="#5576b7" stroke-width="3" stroke-linecap="round"/><circle cx="83" cy="68" r="14" fill="#e8b84e"/><path d="m76 68 5 5 9-11" fill="none" stroke="#075e68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Testa os Teus Conhecimentos</strong><small>Questões rápidas para rever a matéria.</small><span>Começar actividade →</span></a>
         </div>
       </div>
     </section>
