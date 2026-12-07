@@ -119,6 +119,14 @@
     .footer-social a:hover{background:#087f8c;border-color:#70c8c9;transform:translateY(-2px)}
     .footer-social svg{width:21px;height:21px;display:block;fill:currentColor}
     .footer-social a:focus-visible{outline:3px solid #f3c969;outline-offset:3px}
+
+    /* Página inicial em duas colunas: artigos em destaque e recursos laterais */
+    .nav-tools{display:flex;align-items:center;gap:10px}.search-toggle{width:43px;height:43px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--teal-dark);display:grid;place-items:center;cursor:pointer}.search-toggle svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}.search-toggle:hover{border-color:var(--teal);background:#f0fafa}.header-search{position:absolute;right:max(20px,calc((100vw - 1160px)/2));top:calc(100% + 8px);width:min(430px,calc(100vw - 28px));padding:10px;background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);display:flex;gap:8px;z-index:30}.header-search[hidden]{display:none}.header-search input{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:11px 12px;outline:none}.header-search input:focus{border-color:var(--teal);box-shadow:0 0 0 3px #087f8c18}.header-search button{width:40px;border:0;border-radius:10px;background:#eef8f8;color:var(--teal-dark);font-size:1.4rem;cursor:pointer}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .home-columns{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(285px,.9fr);gap:26px;align-items:start;padding-top:34px;padding-bottom:58px}.home-feed{min-width:0}.feed-heading{padding:7px 2px 19px;border-bottom:1px solid var(--line);margin-bottom:20px}.feed-heading h2,.sidebar-heading h2{font-size:clamp(1.65rem,3vw,2.25rem);line-height:1.15;letter-spacing:-.8px;color:#123940;margin:6px 0}.feed-heading p{color:var(--muted);margin:0 0 8px}.feed-count{font-size:.8rem;color:var(--muted);font-weight:700}.home-article-list{display:grid;gap:17px}.home-article-card{display:grid;grid-template-columns:minmax(145px,.78fr) minmax(0,1.35fr);gap:18px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 7px 22px #174b5308;transition:transform .2s,box-shadow .2s}.home-article-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.home-article-image{display:block;min-height:170px;background:#e8f7f8}.home-article-image img{display:block;width:100%;height:100%;min-height:170px;max-height:220px;object-fit:cover}.home-article-content{padding:17px 17px 17px 0;display:flex;flex-direction:column;align-items:flex-start;min-width:0}.home-article-content h3{font-size:1.08rem;line-height:1.3;margin:8px 0;color:#17464e}.home-article-content h3 a:hover{color:var(--teal)}.home-article-content p{font-size:.9rem;color:var(--muted);margin:0 0 10px}.home-article-date{font-size:.75rem;color:#71858a;margin-top:auto}.home-read-link{font-size:.87rem;font-weight:850;color:var(--teal);margin-top:8px}.feed-all{margin-top:20px}.feed-loading,.feed-empty{padding:22px;background:#fff;border:1px dashed #b7d5d7;border-radius:16px;color:var(--muted)}.home-sidebar{min-width:0;background:#f2f8f8;border:1px solid var(--line);border-radius:24px;padding:18px;display:grid;gap:14px}.sidebar-heading{padding:5px 4px 8px}.sidebar-heading h2{font-size:1.35rem;margin-bottom:0}.home-sidebar section{padding:19px 15px;margin:0;background:#fff;border:1px solid var(--line);border-radius:18px}.home-sidebar .wrap{width:100%;margin:0}.home-sidebar .active-learning-grid{display:block}.home-sidebar .active-learning-copy{margin-bottom:12px}.home-sidebar .active-learning-copy h2{font-size:1.15rem}.home-sidebar .active-learning-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.home-sidebar .career-tile{min-height:120px;padding:9px}.home-sidebar .career-tile svg{height:58px}.home-sidebar .atlas-home .section-head{display:block;margin-bottom:13px}.home-sidebar .atlas-home .section-head h2{font-size:1.1rem;line-height:1.2}.home-sidebar .atlas-home .section-head p{font-size:.82rem;margin-top:6px}.home-sidebar .atlas-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.home-sidebar .atlas-shortcut{min-height:130px;padding:10px}.home-sidebar .atlas-shortcut .atlas-symbol{height:48px;margin-bottom:5px}.home-sidebar .atlas-shortcut .atlas-symbol svg{width:72px;height:48px}.home-sidebar .atlas-shortcut strong{font-size:.78rem}.home-sidebar .atlas-shortcut small{font-size:.7rem}.home-sidebar .atlas-shortcut span:last-child{font-size:.7rem}.home-sidebar #conteudos .section-head{display:block;margin-bottom:13px}.home-sidebar #conteudos .section-head h2{font-size:1.15rem}.home-sidebar #conteudos .section-head p{font-size:.82rem;margin-top:6px}.home-sidebar .portal-grid{grid-template-columns:1fr;gap:12px}.home-sidebar .portal-card{padding:16px;border-radius:15px}.home-sidebar .portal-card h3{font-size:1.1rem}.home-sidebar .portal-card>p{font-size:.83rem;margin-bottom:12px}.home-sidebar .portal-card-top{margin-bottom:10px}.home-sidebar .home-tool-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.home-sidebar .home-tool-tile{min-height:130px;padding:9px}.home-sidebar .home-tool-tile strong{font-size:.76rem}.home-sidebar .home-tool-tile small{font-size:.68rem}.home-sidebar .career-tiles{gap:7px}.home-sidebar .career-tile strong{font-size:.74rem}.home-sidebar .section-footnote{font-size:.7rem}.home-sidebar #sobre .section-head{display:block;margin-bottom:10px}.home-sidebar #sobre .section-head h2{font-size:1.12rem}.home-sidebar #sobre .section-head p{font-size:.8rem}.home-sidebar #sobre .highlight-panel{padding:15px;border-radius:14px}.home-sidebar #sobre .highlight-panel h3{font-size:1rem}.home-sidebar #sobre .highlight-panel p{font-size:.82rem}.home-sidebar #sobre .btn{padding:10px 12px;font-size:.8rem}
+    @media(max-width:900px){.home-columns{grid-template-columns:minmax(0,1.25fr) minmax(255px,.85fr);gap:16px}.home-sidebar{padding:12px}}
+    @media(max-width:720px){.home-columns{grid-template-columns:1fr;gap:24px;padding-top:25px}.home-sidebar{order:2}.home-feed{order:1}.home-article-card{grid-template-columns:130px minmax(0,1fr);gap:13px}.home-article-image,.home-article-image img{min-height:150px}.home-article-content{padding:13px 12px 13px 0}.home-article-content h3{font-size:.98rem}.home-article-content p{font-size:.82rem}.home-sidebar section{padding:16px}.navlinks{top:76px}.header-search{right:14px}}
+    @media(max-width:440px){.home-article-card{grid-template-columns:105px minmax(0,1fr);gap:10px}.home-article-image,.home-article-image img{min-height:138px}.home-article-content{padding:10px 9px 10px 0}.home-article-content h3{font-size:.9rem}.home-article-content p{font-size:.76rem;line-height:1.45}.home-sidebar .home-tool-tiles{grid-template-columns:1fr 1fr}}
+
 </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7PXB7XEM2"></script>
@@ -148,9 +156,17 @@
     <div class="wrap nav">
       <a class="brand" href="#inicio" aria-label="Enfermagem com Cuidado e Amor - início"><span class="brandmark">✚</span><span>Enfermagem com<br><strong>Cuidado e Amor</strong><small>Aprender • Cuidar • Evoluir</small></span></a>
       <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
-        <a href="#inicio">Início</a><a href="#aprender">Aprender</a><a href="#atlas-anatomia">Atlas do Corpo</a><a href="#carreira">Carreira na Saúde</a><a href="artigos/">Artigos</a><a href="#sobre">Sobre</a>
+        <a href="#inicio">Início</a><a href="#artigos-recentes">Artigos</a><a href="#aprender">Aprender</a><a href="#atlas-anatomia">Atlas do Corpo</a><a href="#carreira">Carreira na Saúde</a><a href="#sobre">Sobre</a>
       </nav>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navlinks">☰ Menu</button>
+      <div class="nav-tools">
+        <button class="search-toggle" id="searchToggle" type="button" aria-label="Abrir pesquisa" aria-expanded="false" aria-controls="homeSearch"> <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navlinks">☰ Menu</button>
+      </div>
+      <form class="header-search" id="homeSearch" role="search" hidden>
+        <label class="sr-only" for="homeSearchInput">Pesquisar artigos</label>
+        <input id="homeSearchInput" type="search" placeholder="Pesquisar artigos por tema ou palavra-chave…" autocomplete="off">
+        <button type="button" id="closeSearch" aria-label="Fechar pesquisa">×</button>
+      </form>
     </div>
   </header>
   <main>
@@ -168,7 +184,24 @@
       </div>
     </section>
     <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><b>📘</b> Aprendizagem acessível</div><div class="trust-item"><b>🩺</b> Informação responsável</div><div class="trust-item"><b>🤝</b> Cuidado com humanidade</div></div></div>
-    <section class="highlight active-learning" id="aprender">
+
+    <div class="home-columns wrap">
+      <section class="home-feed" id="artigos-recentes" aria-labelledby="home-articles-title">
+        <div class="feed-heading">
+          <span class="kicker">Biblioteca de aprendizagem</span>
+          <h2 id="home-articles-title">Artigos recentes</h2>
+          <p>Novos conteúdos de enfermagem e saúde, organizados para leitura e consulta.</p>
+          <span class="feed-count" id="homeArticleCount" aria-live="polite">A carregar artigos…</span>
+        </div>
+        <div class="home-article-list" id="homeArticleList">
+          <div class="feed-loading">A carregar os artigos publicados…</div>
+        </div>
+        <p class="feed-empty" id="homeArticleEmpty" hidden>Não encontrámos artigos para essa pesquisa. Experimenta outra palavra.</p>
+        <a class="portal-action feed-all" href="artigos/">Ver toda a biblioteca de artigos <span aria-hidden="true">→</span></a>
+      </section>
+      <aside class="home-sidebar" aria-label="Outras áreas do portal">
+        <div class="sidebar-heading"><span class="kicker">Explorar o portal</span><h2>Outros recursos</h2></div>
+            <section class="highlight active-learning" id="aprender">
       <div class="wrap active-learning-grid">
         <div class="active-learning-copy">
           <span class="kicker">Área de aprendizagem</span>
@@ -271,7 +304,8 @@
       </div>
     </section>
 
-    <section id="sobre" class="about-portal">
+
+            <section id="sobre" class="about-portal">
       <div class="wrap">
         <div class="section-head">
           <div><span class="kicker">Sobre o portal</span><h2>Conhecimento ao serviço do cuidado</h2></div>
@@ -284,7 +318,45 @@
         </div>
       </div>
     </section>
-  </main>
+
+      </aside>
+    </div>
+    <script>
+    (function(){
+      const list=document.getElementById('homeArticleList');
+      const count=document.getElementById('homeArticleCount');
+      const empty=document.getElementById('homeArticleEmpty');
+      const search=document.getElementById('homeSearchInput');
+      let items=[];
+      const normalize=value=>(value||'').toLocaleLowerCase('pt').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();
+      function render(){
+        const term=normalize(search?.value||'');
+        const visible=items.filter(a=>normalize([a.title,a.description,a.category,a.body].join(' ')).includes(term));
+        list.innerHTML='';
+        visible.slice(0,8).forEach(a=>{
+          const card=document.createElement('article');card.className='home-article-card';
+          const link=document.createElement('a');link.className='home-article-image';link.href='artigos/ler.html?slug='+encodeURIComponent((a.slug||'').trim());
+          const img=document.createElement('img');img.src=a.image||'imagens/quiz-estudo.svg';img.alt=a.image_alt||a.title;img.loading='lazy';link.append(img);
+          const content=document.createElement('div');content.className='home-article-content';
+          const tag=document.createElement('span');tag.className='tag';tag.textContent=a.category||'Artigo educativo';
+          const title=document.createElement('h3');const titleLink=document.createElement('a');titleLink.href=link.href;titleLink.textContent=a.title;title.append(titleLink);
+          const excerpt=document.createElement('p');excerpt.textContent=a.description||'Leia este conteúdo educativo.';
+          const meta=document.createElement('span');meta.className='home-article-date';meta.textContent=a.date?new Date(a.date).toLocaleDateString('pt-PT',{day:'2-digit',month:'short',year:'numeric'}):'Artigo publicado';
+          const read=document.createElement('a');read.className='home-read-link';read.href=link.href;read.textContent='Ler artigo →';
+          content.append(tag,title,excerpt,meta,read);card.append(link,content);list.append(card);
+        });
+        count.textContent=visible.length+' artigo(s) encontrado(s)';
+        empty.hidden=visible.length!==0;
+        if(!visible.length)list.innerHTML='';
+        if(!term&&visible.length>8)count.textContent='A mostrar os 8 artigos mais recentes de '+visible.length;
+      }
+      fetch('artigos/articles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Falha ao carregar');return r.json()}).then(data=>{
+        items=(Array.isArray(data.articles)?data.articles:[]).filter(a=>a&&a.title&&a.slug).sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));
+        render();
+      }).catch(()=>{count.textContent='A biblioteca está temporariamente indisponível.';list.innerHTML='<p class="feed-loading">Visita a <a href="artigos/">biblioteca de artigos</a> para consultar os conteúdos.</p>';});
+      search?.addEventListener('input',render);
+    })();
+    </script>  </main>
   <footer>
     <div class="wrap">
       <div class="footer-grid">
@@ -310,6 +382,12 @@
     const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
     menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
     nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    const searchToggle=document.getElementById('searchToggle'),searchPanel=document.getElementById('homeSearch'),searchInput=document.getElementById('homeSearchInput'),closeSearch=document.getElementById('closeSearch');
+    function openSearch(){searchPanel.hidden=false;searchToggle.setAttribute('aria-expanded','true');searchInput.focus();}
+    function hideSearch(){searchPanel.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchInput.value='';searchInput.dispatchEvent(new Event('input'));}
+    searchToggle.addEventListener('click',()=>searchPanel.hidden?openSearch():hideSearch());
+    closeSearch.addEventListener('click',hideSearch);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!searchPanel.hidden)hideSearch();});
     document.getElementById('year').textContent=new Date().getFullYear();
   </script>
 <style id="eca-share-style">#eca-share{max-width:900px;margin:38px auto 24px;padding:22px;background:#f0f9f9;border:1px solid #cfe6e8;border-radius:18px;color:#18343b;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}#eca-share .eca-share-title{margin:0 0 6px;font-size:1.18rem;font-weight:800;color:#075e68}#eca-share p{margin:0 0 15px;color:#536d73;line-height:1.55}#eca-share .eca-share-actions{display:flex;flex-wrap:wrap;gap:10px}#eca-share a,#eca-share button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border:1px solid #087f8c;border-radius:11px;background:#fff;color:#075e68;text-decoration:none;font:700 .94rem system-ui;cursor:pointer}#eca-share .eca-primary{background:#087f8c;color:#fff}#eca-share .eca-share-status{display:block;min-height:1.4em;margin-top:10px;color:#075e68;font-size:.9rem}@media(max-width:560px){#eca-share{margin:26px 12px;padding:17px}#eca-share .eca-share-actions>*{flex:1 1 42%}}</style><section id="eca-share" aria-label="Partilhar esta página"><h2 class="eca-share-title">Gostaste deste conteúdo?</h2><p>Ajuda mais pessoas a aprender: partilha esta página.</p><div class="eca-share-actions"><button type="button" class="eca-primary" data-share="native">↗ Partilhar</button><a data-share="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a><a data-share="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" data-share="copy">Copiar link</button></div><span class="eca-share-status" role="status" aria-live="polite"></span></section><script id="eca-share-script">(()=>{const root=document.getElementById('eca-share');if(!root||root.dataset.ready)return;root.dataset.ready='1';const title=document.title||'Enfermagem com Cuidado e Amor';const url=window.location.href;const quiz=/\/questionarios\//i.test(location.pathname),caso=/\/casos-clinicos\//i.test(location.pathname);const intro=quiz?'Desafia alguém a responder a este questionário!':caso?'Partilha este caso clínico e convida alguém a discutir a situação.':'Partilha este conteúdo educativo com colegas e amigos.';root.querySelector('[data-share="facebook"]').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);root.querySelector('[data-share="whatsapp"]').href='https://wa.me/?text='+encodeURIComponent(title+' — '+url);const status=root.querySelector('.eca-share-status');root.querySelector('[data-share="native"]').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title,text:intro,url})}catch(e){if(e&&e.name!=='AbortError')status.textContent='Não foi possível abrir a partilha.'}}else status.textContent='Escolhe Facebook, WhatsApp ou Copiar link.'});root.querySelector('[data-share="copy"]').addEventListener('click',async()=>{try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(url);else{const f=document.createElement('textarea');f.value=url;f.style.position='fixed';f.style.opacity='0';document.body.appendChild(f);f.select();const ok=document.execCommand('copy');f.remove();if(!ok)throw Error('copy')}status.textContent='Link copiado! Já podes colá-lo.'}catch(e){status.textContent='Copia o endereço da página na barra do navegador.'}})})();</script>
