@@ -43,7 +43,7 @@
     .active-learning-copy .kicker{display:inline-block;margin-bottom:7px}
     .active-learning-copy h2{font-size:clamp(2.25rem,4vw,3.15rem);line-height:1.05;letter-spacing:-1.4px;margin:4px 0 12px;color:#123940}
     .active-learning-copy p{max-width:390px;color:var(--muted);margin:0 0 22px;font-size:1rem}
-    .active-learning-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+    .active-learning-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
     .learning-step{min-width:0;min-height:150px;padding:20px 16px;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
     .learning-step:hover{transform:translateY(-4px);border-color:#9acfd0}
     .learning-step span{font-size:.76rem;font-weight:900;color:var(--teal);margin-bottom:auto}
@@ -51,7 +51,7 @@
     .learning-step small{font-size:.82rem;color:var(--muted)}
     .step-quizzes span{color:#5576b7}.step-articles span{color:#b17b19}
     @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.active-learning-grid{grid-template-columns:1fr;gap:25px}.active-learning-copy p{max-width:620px}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
-    @media(max-width:580px){.active-learning-steps{gap:9px}.learning-step{min-height:128px;padding:15px 11px}.learning-step strong{font-size:.96rem}.learning-step small{font-size:.75rem}.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
+    @media(max-width:580px){.active-learning-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.learning-step{min-height:128px;padding:15px 11px}.learning-step strong{font-size:.96rem}.learning-step small{font-size:.75rem}.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
   </style>
 </head>
 <body>
@@ -119,15 +119,16 @@
     <section class="highlight active-learning" id="aprender">
       <div class="wrap active-learning-grid">
         <div class="active-learning-copy">
-          <span class="kicker">Aprendizagem activa</span>
+          <span class="kicker">Aprendizagem ativa</span>
           <h2>Aprender fazendo.</h2>
-          <p>Explore, pratique e aprofunde conhecimentos com recursos pensados para a aprendizagem em saúde.</p>
-          <a class="btn btn-primary" href="artigos/">Começar a aprender <span aria-hidden="true">→</span></a>
+          <p>Escolha o formato que melhor acompanha o seu momento de estudo: leia, pratique, teste os seus conhecimentos e consulte materiais de apoio.</p>
+          <a class="btn btn-primary" href="artigos/">Ver todos os conteúdos <span aria-hidden="true">→</span></a>
         </div>
-        <div class="active-learning-steps" aria-label="Percurso de aprendizagem">
-          <a class="learning-step step-cases" href="casos-clinicos/"><span>01</span><strong>Explorar</strong><small>Casos clínicos</small></a>
-          <a class="learning-step step-quizzes" href="questionarios/"><span>02</span><strong>Praticar</strong><small>Questionários</small></a>
-          <a class="learning-step step-articles" href="artigos/"><span>03</span><strong>Aprofundar</strong><small>Artigos</small></a>
+        <div class="active-learning-steps" aria-label="Formas de aprender no portal">
+          <a class="learning-step step-articles" href="artigos/"><span>01 · LER</span><strong>Artigos</strong><small>Explicações e guias de estudo</small></a>
+          <a class="learning-step step-cases" href="casos-clinicos/"><span>02 · ANALISAR</span><strong>Casos clínicos</strong><small>Aplicar conhecimentos em situações de estudo</small></a>
+          <a class="learning-step step-quizzes" href="questionarios/"><span>03 · TESTAR</span><strong>Questionários</strong><small>Verificar o que já aprendeu</small></a>
+          <a class="learning-step step-resources" href="ferramentas/"><span>04 · CONSULTAR</span><strong>Recursos de estudo</strong><small>Materiais de apoio e saúde preventiva</small></a>
         </div>
       </div>
     </section>
