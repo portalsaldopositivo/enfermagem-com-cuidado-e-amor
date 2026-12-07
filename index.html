@@ -47,12 +47,16 @@
     .portal-links a{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.91rem;font-weight:650;color:#365b62}
     .portal-links a span{color:var(--teal);font-weight:850}
     .portal-links a:hover{color:var(--teal)}
-    .career-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:3px 0 22px}
-    .career-tile{min-width:0;min-height:158px;padding:12px 13px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:1px solid var(--line);border-radius:16px;background:#fbfefe;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .career-card{padding:24px}
+    .career-card .portal-card-top{margin-bottom:12px}
+    .career-card h3{font-size:1.3rem;margin-bottom:14px}
+    .career-card .portal-label{font-size:.7rem}
+    .career-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 16px}
+    .career-tile{min-width:0;min-height:142px;padding:10px 11px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;border:1px solid var(--line);border-radius:15px;background:#fbfefe;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
     .career-tile:hover{transform:translateY(-3px);border-color:#9acfd0;box-shadow:0 9px 20px #174b5310}
     .career-tile svg{width:100%;height:76px;display:block}
-    .career-tile strong{font-size:.88rem;line-height:1.25;color:#17464e}
-    .career-tile span{font-size:.76rem;font-weight:800;color:var(--teal);margin-top:auto}
+    .career-tile strong{font-size:.82rem;line-height:1.25;color:#17464e}
+    .career-tile span{font-size:.72rem;font-weight:800;color:var(--teal);margin-top:auto}
     .portal-action{margin-top:auto;display:inline-flex;align-items:center;gap:9px;align-self:flex-start;padding:12px 16px;background:var(--teal);color:white;border-radius:12px;font-weight:800;font-size:.9rem}
     .portal-action:hover{background:var(--teal-dark)}
     .section-footnote{margin:17px 2px 0;color:var(--muted);font-size:.8rem}
@@ -128,7 +132,6 @@
           <article class="portal-card career-card" id="carreira">
             <div class="portal-card-top"><span class="portal-icon">🌱</span><span class="portal-label">Desenvolvimento profissional</span></div>
             <h3>Construir uma carreira na Saúde</h3>
-            <p>Escolha uma área para explorar orientações e oportunidades para o seu percurso profissional.</p>
             <div class="career-tiles">
               <a class="career-tile" href="estudantes/#candidaturas">
                 <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de currículo"><rect x="30" y="10" width="57" height="70" rx="8" fill="#e5f6f5"/><path d="M44 29h29M44 40h29M44 51h18" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/><circle cx="83" cy="65" r="17" fill="#f3c969"/><path d="m76 65 5 5 10-12" fill="none" stroke="#075e68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
