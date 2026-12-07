@@ -47,9 +47,12 @@
     .portal-links a{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);font-size:.91rem;font-weight:650;color:#365b62}
     .portal-links a span{color:var(--teal);font-weight:850}
     .portal-links a:hover{color:var(--teal)}
-    .career-topics{display:grid;gap:12px;margin:2px 0 24px}
-    .career-topics>div{display:flex;align-items:flex-start;gap:12px;color:#45636a;font-size:.91rem}
-    .career-topics b{flex:0 0 31px;height:31px;display:grid;place-items:center;border-radius:10px;background:#edf3ff;color:#5474ae;font-size:.76rem}
+    .career-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:3px 0 22px}
+    .career-tile{min-width:0;min-height:158px;padding:12px 13px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:1px solid var(--line);border-radius:16px;background:#fbfefe;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .career-tile:hover{transform:translateY(-3px);border-color:#9acfd0;box-shadow:0 9px 20px #174b5310}
+    .career-tile svg{width:100%;height:76px;display:block}
+    .career-tile strong{font-size:.88rem;line-height:1.25;color:#17464e}
+    .career-tile span{font-size:.76rem;font-weight:800;color:var(--teal);margin-top:auto}
     .portal-action{margin-top:auto;display:inline-flex;align-items:center;gap:9px;align-self:flex-start;padding:12px 16px;background:var(--teal);color:white;border-radius:12px;font-weight:800;font-size:.9rem}
     .portal-action:hover{background:var(--teal-dark)}
     .section-footnote{margin:17px 2px 0;color:var(--muted);font-size:.8rem}
@@ -125,14 +128,26 @@
           <article class="portal-card career-card" id="carreira">
             <div class="portal-card-top"><span class="portal-icon">🌱</span><span class="portal-label">Desenvolvimento profissional</span></div>
             <h3>Construir uma carreira na Saúde</h3>
-            <p>Orientações para estudantes e profissionais: desde o primeiro currículo até à descoberta de diferentes caminhos profissionais.</p>
-            <div class="career-topics">
-              <div><b>01</b><span>Currículos, candidaturas e entrevistas</span></div>
-              <div><b>02</b><span>Estágios, competências e crescimento profissional</span></div>
-              <div><b>03</b><span>Empreendedorismo e trabalho independente na saúde</span></div>
-              <div><b>04</b><span>Possibilidades de rendimento para além dos hospitais e clínicas</span></div>
+            <p>Escolha uma área para explorar orientações e oportunidades para o seu percurso profissional.</p>
+            <div class="career-tiles">
+              <a class="career-tile" href="estudantes/#candidaturas">
+                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de currículo"><rect x="30" y="10" width="57" height="70" rx="8" fill="#e5f6f5"/><path d="M44 29h29M44 40h29M44 51h18" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/><circle cx="83" cy="65" r="17" fill="#f3c969"/><path d="m76 65 5 5 10-12" fill="none" stroke="#075e68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <strong>Currículos e candidaturas</strong><span>Ver orientações ↗</span>
+              </a>
+              <a class="career-tile" href="estudantes/#primeiros-passos">
+                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de formação e estágio"><path d="M16 34 60 13l44 21-44 21z" fill="#dce9ff" stroke="#5576b7" stroke-width="3" stroke-linejoin="round"/><path d="M35 44v17c14 13 36 13 50 0V44" fill="#eaf3ff" stroke="#5576b7" stroke-width="3"/><path d="M104 35v28" stroke="#5576b7" stroke-width="4" stroke-linecap="round"/><circle cx="104" cy="68" r="5" fill="#f3c969"/></svg>
+                <strong>Estágios e primeiro emprego</strong><span>Ver orientações ↗</span>
+              </a>
+              <a class="career-tile" href="estudantes/#desenvolvimento">
+                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de crescimento profissional"><rect x="19" y="56" width="17" height="22" rx="4" fill="#ccebe8"/><rect x="48" y="39" width="17" height="39" rx="4" fill="#9dd9d5"/><rect x="77" y="19" width="17" height="59" rx="4" fill="#087f8c"/><path d="m21 43 26-17 21 5 26-20" fill="none" stroke="#d49a2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M83 11h11v11" fill="none" stroke="#d49a2b" stroke-width="4" stroke-linecap="round"/></svg>
+                <strong>Desenvolvimento profissional</strong><span>Ver orientações ↗</span>
+              </a>
+              <a class="career-tile" href="estudantes/#outros-caminhos">
+                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de ideias e empreendedorismo"><path d="M60 12c-18 0-29 13-29 28 0 11 6 18 14 24v10h30V64c8-6 14-13 14-24 0-15-11-28-29-28" fill="#fff0c9" stroke="#d49a2b" stroke-width="3"/><path d="M48 81h24M51 87h18" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/><path d="M60 27v24M48 39h24" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/></svg>
+                <strong>Empreendedorismo e outros caminhos</strong><span>Ver possibilidades ↗</span>
+              </a>
             </div>
-            <a class="portal-action" href="estudantes/">Explorar carreira na saúde <span aria-hidden="true">↗</span></a>
+            <a class="portal-action" href="estudantes/">Ver toda a área de carreira <span aria-hidden="true">↗</span></a>
           </article>
         </div>
         <p class="section-footnote">Os conteúdos são educativos e respeitam os limites de formação, competência e regulamentação de cada profissão.</p>
