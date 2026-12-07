@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087f8c">
+<meta name="description" content="Calculadora educativa de medicamentos para praticar cálculos de enfermagem. Não utilizar para medicar pessoas.">
+<title>Calculadora de Medicamentos | Enfermagem com Cuidado e Amor</title>
+<style>
+:root{--teal:#087f8c;--dark:#075e68;--ink:#18343b;--muted:#61777d;--line:#dce9eb;--bg:#f5fafa;--amber:#a86708;--amberbg:#fff7e7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{width:min(960px,calc(100% - 30px));margin:auto}header{background:#fff;border-bottom:1px solid var(--line);padding:16px 0}.brand{font-weight:850;color:var(--teal);text-decoration:none}main{padding:30px 0 65px}.crumb{font-size:.85rem;color:var(--muted)}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12;letter-spacing:-1px;margin:12px 0;color:#123940}.lead{color:#587178;font-size:1.08rem}.warning{background:var(--amberbg);border:1px solid #f0d49b;border-left:5px solid #d59b25;border-radius:13px;padding:17px;margin:22px 0}.warning strong{display:block;color:#805000;margin-bottom:5px}.warning p{margin:0;color:#684c20}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.tabs button{border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--dark);padding:10px 14px;font-weight:750;cursor:pointer}.tabs button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:16px 0;box-shadow:0 8px 25px #174b5308}.panel h2{margin:0 0 6px;font-size:1.3rem}.muted{color:var(--muted);margin-top:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field label{display:block;font-weight:700;font-size:.93rem;margin-bottom:5px}.field input{width:100%;padding:12px;border:1px solid #b9cccf;border-radius:10px;font:inherit;min-height:48px}.field input:focus{outline:3px solid #087f8c2b;border-color:var(--teal)}.hint{font-size:.82rem;color:var(--muted);margin:4px 0}.btn{background:var(--teal);color:#fff;border:0;border-radius:11px;padding:12px 17px;font:inherit;font-weight:800;cursor:pointer;margin-top:15px}.result{display:none;background:#eaf7f5;border:1px solid #b7e1dc;border-radius:12px;padding:15px;margin-top:16px}.result strong{display:block;color:var(--dark);font-size:1.15rem}.result p{margin:4px 0 0}.formula{font-size:.9rem;color:#526b70;background:#f4f8f8;border-radius:9px;padding:10px;margin-top:12px}.back{display:inline-block;margin-top:20px;color:var(--teal);font-weight:800;text-decoration:none}.hidden{display:none!important}footer{background:#123940;color:#c4dadd;padding:22px 0;font-size:.85rem}@media(max-width:620px){.grid{grid-template-columns:1fr}.panel{padding:17px}.tabs button{flex:1 1 45%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../">✚ Enfermagem com Cuidado e Amor</a></div></header>
+<main class="wrap">
+<div class="crumb"><a href="../">Início</a> / <a href="./">Ferramentas</a> / Calculadora de Medicamentos</div>
+<h1>Calculadora de Medicamentos</h1>
+<p class="lead">Ferramenta educativa para praticar operações matemáticas utilizadas no estudo dos cálculos de enfermagem.</p>
+<section class="warning" role="alert" aria-label="Aviso importante">
+<strong>⚠ AVISO IMPORTANTE — USO EXCLUSIVAMENTE EDUCATIVO</strong>
+<p>Esta calculadora destina-se exclusivamente ao estudo e à aprendizagem. <b>Não deve ser utilizada para preparar, administrar ou decidir a medicação de qualquer pessoa.</b> Os exercícios e resultados devem ser acompanhados e verificados por um profissional de saúde competente. Nunca substitui uma prescrição, protocolos clínicos, formação ou avaliação profissional. Não introduza dados de pacientes.</p>
+</section>
+<div class="tabs" role="tablist" aria-label="Tipo de exercício">
+<button type="button" role="tab" aria-selected="true" data-tab="volume">Dose e volume</button>
+<button type="button" role="tab" aria-selected="false" data-tab="peso">Exercício por peso</button>
+<button type="button" role="tab" aria-selected="false" data-tab="gotas">Gotas por minuto</button>
+</div>
+<section class="panel" id="volume" role="tabpanel">
+<h2>1. Exercício: dose e volume</h2><p class="muted">Pratica a relação entre uma quantidade hipotética e a concentração indicada no enunciado.</p>
+<div class="grid">
+<div class="field"><label for="dose">Quantidade do exercício (mg)</label><input id="dose" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Ex.: 250"></div>
+<div class="field"><label for="conc">Concentração indicada (mg/mL)</label><input id="conc" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Ex.: 50"></div>
+</div><button class="btn" type="button" data-calc="volume">Calcular exercício</button>
+<div class="result" id="result-volume" aria-live="polite"></div>
+<div class="formula">Fórmula matemática: volume (mL) = quantidade (mg) ÷ concentração (mg/mL).</div>
+</section>
+<section class="panel hidden" id="peso" role="tabpanel">
+<h2>2. Exercício matemático por peso</h2><p class="muted">Multiplica um valor hipotético em mg/kg pelo peso fictício do exercício. O cálculo não avalia se qualquer dose é adequada ou segura.</p>
+<div class="grid">
+<div class="field"><label for="rate">Valor do enunciado (mg/kg)</label><input id="rate" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Introduza o valor do exercício"></div>
+<div class="field"><label for="weight">Peso fictício (kg)</label><input id="weight" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Introduza o peso do exercício"></div>
+</div><button class="btn" type="button" data-calc="peso">Calcular exercício</button>
+<div class="result" id="result-peso" aria-live="polite"></div>
+<div class="formula">Fórmula matemática: quantidade calculada (mg) = valor do enunciado (mg/kg) × peso (kg).</div>
+</section>
+<section class="panel hidden" id="gotas" role="tabpanel">
+<h2>3. Exercício: gotas por minuto</h2><p class="muted">Pratica a conversão matemática de volume e tempo com um fator de gotejamento hipotético fornecido no enunciado.</p>
+<div class="grid">
+<div class="field"><label for="fluid">Volume do exercício (mL)</label><input id="fluid" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Volume em mL"></div>
+<div class="field"><label for="factor">Fator indicado no exercício (gotas/mL)</label><input id="factor" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Gotas por mL"></div>
+<div class="field"><label for="minutes">Tempo do exercício (minutos)</label><input id="minutes" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Tempo em minutos"></div>
+</div><button class="btn" type="button" data-calc="gotas">Calcular exercício</button>
+<div class="result" id="result-gotas" aria-live="polite"></div>
+<div class="formula">Fórmula matemática: gotas/min = (volume (mL) × fator (gotas/mL)) ÷ tempo (min).</div>
+</section>
+<section class="panel"><h2>Antes de estudar</h2><ul><li>Confirma as unidades e os dados do enunciado.</li><li>Refaz o cálculo manualmente e compara o resultado.</li><li>Pede a um docente ou profissional competente para rever os exercícios.</li><li>Não uses estes resultados para orientar cuidados reais ou decisões de medicação.</li></ul></section>
+<a class="back" href="./">← Voltar às ferramentas de estudo</a>
+</main>
+<footer><div class="wrap">© 2026 Enfermagem com Cuidado e Amor · Ferramenta educativa</div></footer>
+<script>
+(()=> {
+const $=id=>document.getElementById(id);
+const num=id=>{const v=Number($(id).value);return Number.isFinite(v)&&v>0?v:null};
+const fmt=n=>new Intl.NumberFormat('pt-PT',{maximumFractionDigits:4}).format(n);
+function show(type,headline,detail){const el=$('result-'+type);el.style.display='block';el.innerHTML='';const strong=document.createElement('strong');strong.textContent=headline;const p=document.createElement('p');p.textContent=detail;el.append(strong,p)}
+function error(type){show(type,'Dados inválidos','Preenche todos os campos com números superiores a zero e confirma as unidades do exercício.')}
+document.querySelectorAll('[data-calc]').forEach(btn=>btn.addEventListener('click',()=>{
+const type=btn.dataset.calc;
+if(type==='volume'){const d=num('dose'),c=num('conc');if(!d||!c)return error(type);const v=d/c;show(type,'Resultado matemático: '+fmt(v)+' mL',fmt(d)+' mg ÷ '+fmt(c)+' mg/mL = '+fmt(v)+' mL.')}
+if(type==='peso'){const r=num('rate'),w=num('weight');if(!r||!w)return error(type);const v=r*w;show(type,'Resultado matemático: '+fmt(v)+' mg',fmt(r)+' mg/kg × '+fmt(w)+' kg = '+fmt(v)+' mg. Este valor não representa uma recomendação de dose.')}
+if(type==='gotas'){const v=num('fluid'),f=num('factor'),t=num('minutes');if(!v||!f||!t)return error(type);const n=v*f/t;show(type,'Resultado matemático: '+fmt(n)+' gotas/min', '('+fmt(v)+' mL × '+fmt(f)+' gotas/mL) ÷ '+fmt(t)+' min = '+fmt(n)+' gotas/min.')}
+}));
+document.querySelectorAll('[data-tab]').forEach(tab=>tab.addEventListener('click',()=>{
+document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===tab)));
+document.querySelectorAll('[role="tabpanel"]').forEach(p=>p.classList.toggle('hidden',p.id!==tab.dataset.tab));
+}));
+})();
+</script>
+</body></html>
