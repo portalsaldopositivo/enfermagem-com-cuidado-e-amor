@@ -297,8 +297,6 @@
     menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
     nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
     document.getElementById('year').textContent=new Date().getFullYear();
-    const options=document.querySelectorAll('.option'),feedback=document.getElementById('quizFeedback');
-    options.forEach(option=>option.addEventListener('click',()=>{options.forEach(o=>{o.disabled=true;if(o.dataset.answer==='correct')o.classList.add('correct')});if(option.dataset.answer==='correct'){feedback.textContent='Correcto! A higiene das mãos é uma medida essencial para interromper a transmissão de microrganismos e reduzir o risco de infecções associadas aos cuidados de saúde.';feedback.style.color='#21835b';}else{option.classList.add('wrong');feedback.textContent='Não é essa a melhor resposta. A opção correcta é B: a higiene das mãos ajuda a prevenir a transmissão de microrganismos.';feedback.style.color='#a94d4d';}}));
   </script>
 </body>
 </html>
