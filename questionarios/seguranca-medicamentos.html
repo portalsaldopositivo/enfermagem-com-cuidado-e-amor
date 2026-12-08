@@ -4,4 +4,17 @@
 const answers=[1,1,0,0,1,1,0,1];
 const explanations=["Os riscos podem surgir em várias etapas do circuito do medicamento, não apenas no momento da administração.","Não se deve improvisar. A dúvida deve ser esclarecida com o profissional responsável, seguindo o procedimento institucional.","A identificação correcta é uma barreira fundamental para evitar que o cuidado seja prestado à pessoa errada.","A informação sobre alergias e reacções anteriores deve ser verificada e comunicada antes do cuidado.","A comunicação atempada permite avaliar o risco para o utente e reduzir a possibilidade de repetição.","O registo correcto apoia a continuidade dos cuidados, a comunicação e a segurança.","Medicamentos de alto risco requerem procedimentos específicos, como verificações adicionais quando definidas pela instituição.","A participação informada ajuda a equipa a conhecer melhor a situação e a esclarecer o tratamento."];
 document.getElementById('quiz').addEventListener('submit',e=>{e.preventDefault();let score=0;answers.forEach((a,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked');const box=document.getElementById('e'+i);if(chosen&&Number(chosen.value)===a)score++;box.style.display='block';const correctInput=document.querySelector('input[name="q'+i+'"][value="'+a+'"]');const correctText=correctInput?correctInput.parentElement.textContent.trim().replace(/^\s*\d*\.?\s*/, '').replace(/^\s*/, ''):'Opção '+String.fromCharCode(65+a);box.textContent='Resposta correcta: '+String.fromCharCode(65+a)+'. '+correctText+'\n'+(chosen&&Number(chosen.value)===a?'Correcto. ':'Resposta incorrecta ou não seleccionada. ')+'Explicação: '+explanations[i]});document.getElementById('result').textContent='Resultado: '+score+' de '+answers.length+' respostas correctas. Reveja as explicações antes de repetir.';});
-</script></body></html>
+</script><!-- HilltopAds: banner no final do conteúdo -->
+<script>
+(function(zmugrvh){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = zmugrvh || {};
+s.src = "\/\/fond-appointment.com\/biXxV.sUdGGVle0eY\/Whcq\/CeimY9VuPZ\/UWlmkIPkTRcF3ZMuDNMAzAO-TFcPtPNTzYcWwLMkz\/QawTMNQM";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body></html>
