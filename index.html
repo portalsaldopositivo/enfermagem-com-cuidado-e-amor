@@ -329,6 +329,11 @@
       const search=document.getElementById('homeSearchInput');
       let items=[];
       const normalize=value=>(value||'').toLocaleLowerCase('pt').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+      function articleImageUrl(path){
+        if(!path)return '';
+        if(location.hostname.endsWith('.workers.dev'))return path.replace(/^\\/enfermagem-com-cuidado-e-amor(?=\\/)/,'');
+        return path;
+      }
       function render(){
         const term=normalize(search?.value||'');
         const visible=items.filter(a=>normalize([a.title,a.description,a.category,a.body].join(' ')).includes(term));
@@ -336,7 +341,7 @@
         visible.slice(0,8).forEach(a=>{
           const card=document.createElement('article');card.className='home-article-card';
           const link=document.createElement('a');link.className='home-article-image';link.href='artigos/ler.html?slug='+encodeURIComponent((a.slug||'').trim());
-          const img=document.createElement('img');img.src=a.image||'imagens/quiz-estudo.svg';img.alt=a.image_alt||a.title;img.loading='lazy';link.append(img);
+          const img=document.createElement('img');img.src=articleImageUrl(a.image)||'imagens/quiz-estudo.svg';img.alt=a.image_alt||a.title;img.loading='lazy';link.append(img);
           const content=document.createElement('div');content.className='home-article-content';
           const tag=document.createElement('span');tag.className='tag';tag.textContent=a.category||'Artigo educativo';
           const title=document.createElement('h3');const titleLink=document.createElement('a');titleLink.href=link.href;titleLink.textContent=a.title;title.append(titleLink);
