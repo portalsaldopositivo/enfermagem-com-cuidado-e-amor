@@ -14,4 +14,17 @@ const data=[
 let n=0,score=0;const root=document.getElementById('quiz');
 data.forEach((q,i)=>{const box=document.createElement('section');box.className='q';const h=document.createElement('h2');h.textContent=(i+1)+'. '+q[0];box.appendChild(h);const exp=document.createElement('p');exp.className='exp';q[1].forEach((v,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=String.fromCharCode(65+j)+'. '+v;b.onclick=()=>{if(box.dataset.done)return;box.dataset.done='1';n++;if(j===q[2])score++;box.querySelectorAll('button').forEach((x,k)=>{x.disabled=true;if(k===q[2])x.classList.add('good');if(k===j&&j!==q[2])x.classList.add('bad')});exp.textContent='Resposta correcta: '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]]+'\n'+(j===q[2]?'Correcto. ':'Resposta incorrecta. ')+'Explicação: '+q[3];if(n===data.length)document.getElementById('finish').disabled=false};box.appendChild(b)});box.appendChild(exp);root.appendChild(box)});
 document.getElementById('finish').onclick=()=>document.getElementById('score').textContent='Resultado: '+score+' de '+data.length+'. Reveja as explicações para consolidar a aprendizagem.';
-</script></body></html>
+</script><!-- HilltopAds: banner no final do conteúdo -->
+<script>
+(function(zmugrvh){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = zmugrvh || {};
+s.src = "\/\/fond-appointment.com\/biXxV.sUdGGVle0eY\/Whcq\/CeimY9VuPZ\/UWlmkIPkTRcF3ZMuDNMAzAO-TFcPtPNTzYcWwLMkz\/QawTMNQM";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body></html>
