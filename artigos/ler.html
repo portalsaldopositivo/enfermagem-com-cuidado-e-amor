@@ -27,7 +27,7 @@
   const description=article.description||'Artigo educativo de enfermagem e saúde.';
   document.querySelector('meta[name="description"]').content=description;
   const date=article.date?new Date(article.date).toLocaleDateString('pt-PT'):'';
-  const imagePath=article.image?(location.hostname.endsWith('.workers.dev')?(article.image.startsWith('/enfermagem-com-cuidado-e-amor/')?article.image.slice('/enfermagem-com-cuidado-e-amor'.length):article.image):article.image):'';
+  const imagePath=(()=>{const path=article.image||'';if(!path)return '';const prefix='/enfermagem-com-cuidado-e-amor';if(location.hostname.endsWith('.workers.dev'))return path.startsWith(prefix+'/')?path.slice(prefix.length):path;return path.startsWith('/imagens/artigos/')?prefix+path:path;})();
   const cover=imagePath?'<img class="cover" src="'+DOMPurify.sanitize(imagePath)+'" alt="'+DOMPurify.sanitize(article.image_alt||article.title)+'">':'';
   const body=DOMPurify.sanitize(marked.parse(article.body||''));
   const references=Array.isArray(article.references)?article.references.filter(Boolean):[];
