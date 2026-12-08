@@ -22,4 +22,17 @@ const form=document.getElementById('quiz');
 data.forEach((q,i)=>{const section=document.createElement('section');section.className='q';const title=document.createElement('strong');title.textContent=(i+1)+'. '+q[0];section.appendChild(title);const opts=document.createElement('div');opts.className='opts';q[1].forEach((v,j)=>{const label=document.createElement('label');const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value=String(j);label.append(input,document.createTextNode(' '+String.fromCharCode(65+j)+'. '+v));opts.appendChild(label)});section.appendChild(opts);const exp=document.createElement('div');exp.className='explain';exp.id='e'+i;section.appendChild(exp);form.appendChild(section)});
 const submit=document.createElement('button');submit.type='submit';submit.className='btn';submit.textContent='Corrigir respostas';form.appendChild(submit);const reset=document.createElement('button');reset.type='button';reset.className='btn secondary';reset.style.marginLeft='8px';reset.textContent='Recomeçar';reset.onclick=()=>location.reload();form.appendChild(reset);
 form.addEventListener('submit',e=>{e.preventDefault();let score=0,answered=0;data.forEach((q,i)=>{const selected=form.querySelector('input[name="q'+i+'"]:checked');const exp=document.getElementById('e'+i);exp.style.display='block';const correct=selected&&Number(selected.value)===q[2];if(selected){answered++;if(correct)score++;}exp.textContent='Resposta correcta: '+String.fromCharCode(65+q[2])+'. '+q[1][q[2]]+'\n'+(correct?'Correcto. ':selected?'Resposta incorrecta. ':'Sem resposta. ')+'Explicação: '+q[3]});const result=document.getElementById('result');if(answered!==data.length){result.className='result';result.textContent='Respondeu a '+answered+' de '+data.length+' perguntas. Reveja as questões sem resposta e corrija novamente.'}else{result.className='result';result.textContent='Resultado: '+score+' de '+data.length+' respostas correctas. Leia as explicações para consolidar a aprendizagem.'}result.scrollIntoView({behavior:'smooth',block:'center'})});
-</script></body></html>
+</script><!-- HilltopAds: banner no final do conteúdo -->
+<script>
+(function(zmugrvh){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = zmugrvh || {};
+s.src = "\/\/fond-appointment.com\/biXxV.sUdGGVle0eY\/Whcq\/CeimY9VuPZ\/UWlmkIPkTRcF3ZMuDNMAzAO-TFcPtPNTzYcWwLMkz\/QawTMNQM";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
+</script>
+</body></html>
