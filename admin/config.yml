@@ -4,10 +4,10 @@ backend:
   branch: main
 
 locale: "pt"
-site_url: https://portalsaldopositivo.github.io/enfermagem-com-cuidado-e-amor
-display_url: https://portalsaldopositivo.github.io/enfermagem-com-cuidado-e-amor
+site_url: https://enfermagem-com-cuidado-e-amor.portalsaldopositivo.workers.dev
+display_url: https://enfermagem-com-cuidado-e-amor.portalsaldopositivo.workers.dev
 media_folder: "imagens/artigos"
-public_folder: "/enfermagem-com-cuidado-e-amor/imagens/artigos"
+public_folder: "/imagens/artigos"
 
 collections:
   - name: "biblioteca"
