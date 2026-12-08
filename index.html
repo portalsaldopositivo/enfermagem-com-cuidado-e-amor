@@ -341,7 +341,7 @@
         list.innerHTML='';
         visible.slice(0,8).forEach(a=>{
           const card=document.createElement('article');card.className='home-article-card';
-          const link=document.createElement('a');link.className='home-article-image';link.href='artigos/ler.html?slug='+encodeURIComponent((a.slug||'').trim());
+          const link=document.createElement('a');link.className='home-article-image';link.href='artigos/'+encodeURIComponent((a.slug||'').trim())+'.html';
           const img=document.createElement('img');img.src=articleImageUrl(a.image)||'imagens/quiz-estudo.svg';img.alt=a.image_alt||a.title;img.loading='lazy';link.append(img);
           const content=document.createElement('div');content.className='home-article-content';
           const tag=document.createElement('span');tag.className='tag';tag.textContent=a.category||'Artigo educativo';
