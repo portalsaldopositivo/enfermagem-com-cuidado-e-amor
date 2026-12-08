@@ -58,7 +58,7 @@
     const tag=document.createElement('span');tag.className='tag';tag.textContent=article.category||'Artigos educativos';
     const title=document.createElement('h2');title.textContent=article.title;
     const excerpt=document.createElement('p');excerpt.textContent=article.description||'Leia este conteúdo educativo.';
-    const link=document.createElement('a');link.href='ler.html?slug='+encodeURIComponent(article.slug);link.textContent='Ler artigo →';
+    const link=document.createElement('a');link.href=encodeURIComponent(article.slug)+'.html';link.textContent='Ler artigo →';
     body.append(tag,title,excerpt,link);card.append(image,body);document.getElementById('article-grid').append(card);
    });
   }catch(error){console.warn('Biblioteca dinâmica indisponível:',error)}
