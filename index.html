@@ -331,8 +331,9 @@
       const normalize=value=>(value||'').toLocaleLowerCase('pt').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
       function articleImageUrl(path){
         if(!path)return '';
-        if(location.hostname.endsWith('.workers.dev'))return (path.startsWith('/enfermagem-com-cuidado-e-amor/')?path.slice('/enfermagem-com-cuidado-e-amor'.length):path);
-        return path;
+        const prefix='/enfermagem-com-cuidado-e-amor';
+        if(location.hostname.endsWith('.workers.dev'))return path.startsWith(prefix+'/')?path.slice(prefix.length):path;
+        return path.startsWith('/imagens/artigos/')?prefix+path:path;
       }
       function render(){
         const term=normalize(search?.value||'');
