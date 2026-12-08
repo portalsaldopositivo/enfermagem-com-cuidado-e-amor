@@ -48,7 +48,7 @@
    const response=await fetch('./articles.json',{cache:'no-store'});
    if(!response.ok) throw new Error('Não foi possível carregar a biblioteca.');
    const data=await response.json();
-   const articleImageUrl=path=>path?(location.hostname.endsWith('.workers.dev')?path.replace(/^\\/enfermagem-com-cuidado-e-amor(?=\\/)/,''):path):'';
+   const articleImageUrl=path=>path?(location.hostname.endsWith('.workers.dev')?(path.startsWith('/enfermagem-com-cuidado-e-amor/')?path.slice('/enfermagem-com-cuidado-e-amor'.length):path):path):'';
    (Array.isArray(data.articles)?data.articles:[]).filter(a=>a&&a.title&&a.slug).forEach(article=>{
     const card=document.createElement('article');card.className='card';
     const image=document.createElement('img');
