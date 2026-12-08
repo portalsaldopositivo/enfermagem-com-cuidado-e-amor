@@ -331,7 +331,7 @@
       const normalize=value=>(value||'').toLocaleLowerCase('pt').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
       function articleImageUrl(path){
         if(!path)return '';
-        if(location.hostname.endsWith('.workers.dev'))return path.replace(/^\\/enfermagem-com-cuidado-e-amor(?=\\/)/,'');
+        if(location.hostname.endsWith('.workers.dev'))return (path.startsWith('/enfermagem-com-cuidado-e-amor/')?path.slice('/enfermagem-com-cuidado-e-amor'.length):path);
         return path;
       }
       function render(){
