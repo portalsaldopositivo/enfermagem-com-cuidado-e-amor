@@ -12,7 +12,16 @@
     :root{--teal:#087f8c;--teal-dark:#075e68;--aqua:#e8f7f8;--blue:#eaf3ff;--ink:#18343b;--muted:#61777d;--line:#dce9eb;--white:#fff;--gold:#f3c969;--shadow:0 16px 42px rgba(18,73,82,.09);--radius:22px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f8fcfc;line-height:1.6}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
     .topline{background:#075e68;color:#e9fbfc;font-size:.82rem;padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.4px}.brandmark{width:45px;height:45px;border-radius:15px;background:linear-gradient(145deg,#0b9aa6,#076572);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 7px 18px #087f8c35}.brand small{display:block;color:var(--muted);font-size:.68rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase}.navlinks{display:flex;align-items:center;gap:23px;font-size:.91rem;font-weight:650;color:#426068}.navlinks a:hover{color:var(--teal)}.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:12px;padding:9px 12px;color:var(--ink)}
+    header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.4px}.brandmark{width:45px;height:45px;border-radius:15px;background:linear-gradient(145deg,#0b9aa6,#076572);display:grid;place-items:center;color:white;font-size:25px;box-shadow:0 7px 18px #087f8c35}.brand small{display:block;color:var(--muted);font-size:.68rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase}.navlinks{display:flex;align-items:center;gap:23px;font-size:.91rem;font-weight:650;color:#426068}.navlinks a:hover,.nav-drop-toggle:hover{color:var(--teal)}
+    .nav-dropdown{position:relative;display:flex;align-items:center}
+    .nav-drop-toggle{display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;padding:10px 0;color:inherit;font:inherit;font-weight:650;cursor:pointer}
+    .nav-drop-toggle span{font-size:1.05rem;transition:transform .18s}
+    .nav-dropdown.open .nav-drop-toggle span{transform:rotate(180deg)}
+    .nav-drop-menu{display:none;position:absolute;top:calc(100% + 9px);left:-14px;z-index:40;min-width:230px;max-width:300px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(18,73,82,.16)}
+    .nav-dropdown.open .nav-drop-menu{display:grid}
+    .nav-drop-menu a{display:block;padding:10px 12px;border-radius:9px;color:#426068;font-size:.88rem;line-height:1.35}
+    .nav-drop-menu a:hover{background:#effafa;color:var(--teal-dark)}
+    .menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:12px;padding:9px 12px;color:var(--ink)}
     .hero{padding:68px 0 56px;background:radial-gradient(circle at 85% 18%,#d8f3f2 0,transparent 30%),linear-gradient(130deg,#effafa,#f5f9ff 70%,#fff)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:#dff3f2;color:var(--teal-dark);font-size:.78rem;font-weight:800;letter-spacing:.4px;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;background:#0e9aa4;border-radius:50%}h1{font-size:clamp(2.35rem,5vw,4.25rem);line-height:1.08;letter-spacing:-2px;margin:19px 0;color:#123940}h1 span{color:var(--teal)}.hero p{font-size:1.1rem;color:#587178;max-width:590px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:13px;font-weight:750;border:1px solid transparent;transition:.2s;cursor:pointer}.btn-primary{background:var(--teal);color:white;box-shadow:0 9px 20px #087f8c30}.btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px)}.btn-light{background:white;border-color:var(--line);color:var(--teal-dark)}.hero-art{min-height:340px;position:relative;display:grid;place-items:center}.orbit{width:min(340px,80vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#c9eeee,#e7f1ff);display:grid;place-items:center;position:relative}.medical-card{width:72%;height:74%;background:white;border-radius:30px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transform:rotate(-5deg);border:1px solid #fff}.medical-cross{width:100px;height:100px;border-radius:30px;background:#e6f8f7;display:grid;place-items:center;color:var(--teal);font-size:72px;font-weight:300;line-height:1}.medical-card strong{font-size:1.1rem}.medical-card small{color:var(--muted)}.float{position:absolute;background:white;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:15px;padding:12px 15px;font-weight:750;color:#31545b}.float.one{top:10%;right:0}.float.two{bottom:9%;left:0}
     .trust{padding:22px 0;background:white;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trust-item{display:flex;align-items:center;justify-content:center;gap:11px;color:#4b6970;font-size:.9rem;font-weight:700}.trust-item b{font-size:1.4rem}
     section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.kicker{color:var(--teal);font-size:.78rem;text-transform:uppercase;font-weight:850;letter-spacing:1px}.section-head h2{font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.15;letter-spacing:-1px;margin:7px 0}.section-head p{color:var(--muted);max-width:570px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:25px;background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 22px #174b5308;transition:.2s}.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.feature-icon{width:51px;height:51px;border-radius:16px;background:var(--aqua);display:grid;place-items:center;font-size:25px;margin-bottom:18px}.feature:nth-child(2) .feature-icon{background:#edf3ff}.feature:nth-child(3) .feature-icon{background:#fff5df}.feature h3{margin:0 0 7px;font-size:1.15rem}.feature p{margin:0 0 17px;color:var(--muted);font-size:.94rem}.arrow{font-weight:800;color:var(--teal);font-size:.9rem}
@@ -72,7 +81,7 @@
     @media(max-width:850px){.home-tool-tiles{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.home-tool-tiles{grid-template-columns:1fr 1fr}.home-tool-tile{min-height:165px;padding:12px}.home-tool-tile strong{font-size:.84rem}.home-tool-tile small{font-size:.74rem}}
 
-    .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .portal-grid{display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;margin:0 auto;gap:22px;align-items:stretch}
     .portal-card{position:relative;overflow:hidden;padding:30px;background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 8px 28px rgba(18,73,82,.06);display:flex;flex-direction:column;min-width:0}
     .portal-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-92px;top:-105px;background:#e8f7f8;z-index:0}
     .career-card:after{background:#eef3ff}
@@ -111,7 +120,7 @@
     .learning-step strong{font-size:1.08rem;line-height:1.2;color:#17464e}
     .learning-step small{font-size:.82rem;color:var(--muted)}
     .step-quizzes span{color:#5576b7}.step-articles span{color:#b17b19}
-    @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.active-learning-grid{grid-template-columns:1fr;gap:25px}.active-learning-copy p{max-width:620px}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
+    @media(max-width:850px){.hero-grid,.highlight-grid,.portal-grid{grid-template-columns:1fr}.active-learning-grid{grid-template-columns:1fr;gap:25px}.active-learning-copy p{max-width:620px}.hero{padding-top:48px}.hero-art{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-dropdown{width:100%;display:block}.nav-drop-toggle{width:100%;justify-content:space-between;padding:10px 0;text-align:left}.nav-drop-menu{position:static;min-width:0;max-width:none;margin:2px 0 8px 8px;padding:5px 8px;border-radius:10px;box-shadow:none;background:#f7fbfb}.nav-drop-menu a{padding:9px 10px}.menu-btn{display:block}.section-head{display:block}.section-head p{margin-top:8px}}
     @media(max-width:580px){.active-learning-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.learning-step{min-height:128px;padding:15px 11px}.learning-step strong{font-size:.96rem}.learning-step small{font-size:.75rem}.wrap{width:min(100% - 28px,1160px)}.topline .wrap{justify-content:center;text-align:center}.brand{font-size:.9rem}.brandmark{width:40px;height:40px}.hero{padding:40px 0}.hero p{font-size:1rem}.hero-art{min-height:265px}.orbit{width:250px}.medical-cross{width:78px;height:78px;font-size:56px}.float{font-size:.78rem;padding:9px 11px}.trust-grid{grid-template-columns:1fr;gap:10px}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.section-head h2{font-size:1.9rem}section{padding:48px 0}.newsletter{padding:27px;display:block}.newsletter .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr;gap:24px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
   
     .footer-social{display:flex;align-items:center;gap:11px;margin:24px 0 18px}
@@ -156,7 +165,56 @@
     <div class="wrap nav">
       <a class="brand" href="#inicio" aria-label="Enfermagem com Cuidado e Amor - início"><span class="brandmark">✚</span><span>Enfermagem com<br><strong>Cuidado e Amor</strong><small>Aprender • Cuidar • Evoluir</small></span></a>
       <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
-        <a href="#inicio">Início</a><a href="#aprender">Aprender</a><a href="#atlas-anatomia">Atlas do Corpo</a><a href="#carreira">Construir carreira</a><a href="sobre/">Sobre</a><a href="artigos/">Artigos</a>
+        <a href="#inicio">Início</a>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Aprender <span aria-hidden="true">⌄</span></button>
+          <div class="nav-drop-menu" role="menu">
+            <a role="menuitem" href="casos-clinicos/">Casos clínicos</a>
+            <a role="menuitem" href="questionarios/">Questionários</a>
+            <a role="menuitem" href="ferramentas/">Ferramentas de estudo</a>
+            <a role="menuitem" href="saude-e-prevencao/">Saúde e prevenção</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Atlas do Corpo <span aria-hidden="true">⌄</span></button>
+          <div class="nav-drop-menu" role="menu">
+            <a role="menuitem" href="atlas-anatomia-fisiologia/#corpo">Atlas do Corpo Humano</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/#sistemas">Sistemas do Corpo</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/#orgaos">Explorar Órgãos</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/cabeca-pescoco.html">Cabeça e pescoço</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/torax.html">Tórax</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/abdomen-pelve.html">Abdómen e pelve</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/esqueleto.html">Sistema esquelético</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/musculos.html">Sistema muscular</a>
+            <a role="menuitem" href="atlas-anatomia-fisiologia/materias/celulas-tecidos.html">Células e tecidos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Construir carreira <span aria-hidden="true">⌄</span></button>
+          <div class="nav-drop-menu" role="menu">
+            <a role="menuitem" href="estudantes/#candidaturas">Currículos e candidaturas</a>
+            <a role="menuitem" href="estudantes/#primeiros-passos">Estágios e primeiro emprego</a>
+            <a role="menuitem" href="estudantes/#desenvolvimento">Desenvolvimento profissional</a>
+            <a role="menuitem" href="estudantes/#outros-caminhos">Empreendedorismo e outros caminhos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Sobre <span aria-hidden="true">⌄</span></button>
+          <div class="nav-drop-menu" role="menu">
+            <a role="menuitem" href="sobre/">Sobre o portal</a>
+            <a role="menuitem" href="privacidade/">Privacidade</a>
+            <a role="menuitem" href="termos/">Termos de utilização</a>
+            <a role="menuitem" href="aviso-medico/">Aviso médico</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-haspopup="true">Artigos <span aria-hidden="true">⌄</span></button>
+          <div class="nav-drop-menu" role="menu">
+            <a role="menuitem" href="artigos/">Todos os artigos</a>
+            <a role="menuitem" href="artigos/diclofenaco-via-intramuscular-adultos.html">Diclofenaco por via intramuscular</a>
+            <a role="menuitem" href="artigos/diclofenaco-visao-geral.html">Diclofenaco: visão geral</a>
+          </div>
+        </div>
       </nav>
       <div class="nav-tools">
 
@@ -254,29 +312,7 @@
             </div>
             <a class="portal-action" href="ferramentas/">Ver todas as ferramentas <span aria-hidden="true">↗</span></a>
           </article>
-          <article class="portal-card career-card" id="carreira">
-            <div class="portal-card-top"><span class="portal-icon">🌱</span><span class="portal-label">Desenvolvimento profissional</span></div>
-            <h3>Construir uma carreira na Saúde</h3>
-            <div class="career-tiles">
-              <a class="career-tile" href="estudantes/#candidaturas">
-                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de currículo"><rect x="30" y="10" width="57" height="70" rx="8" fill="#e5f6f5"/><path d="M44 29h29M44 40h29M44 51h18" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/><circle cx="83" cy="65" r="17" fill="#f3c969"/><path d="m76 65 5 5 10-12" fill="none" stroke="#075e68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <strong>Currículos e candidaturas</strong><span>Ver orientações ↗</span>
-              </a>
-              <a class="career-tile" href="estudantes/#primeiros-passos">
-                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de formação e estágio"><path d="M16 34 60 13l44 21-44 21z" fill="#dce9ff" stroke="#5576b7" stroke-width="3" stroke-linejoin="round"/><path d="M35 44v17c14 13 36 13 50 0V44" fill="#eaf3ff" stroke="#5576b7" stroke-width="3"/><path d="M104 35v28" stroke="#5576b7" stroke-width="4" stroke-linecap="round"/><circle cx="104" cy="68" r="5" fill="#f3c969"/></svg>
-                <strong>Estágios e primeiro emprego</strong><span>Ver orientações ↗</span>
-              </a>
-              <a class="career-tile" href="estudantes/#desenvolvimento">
-                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de crescimento profissional"><rect x="19" y="56" width="17" height="22" rx="4" fill="#ccebe8"/><rect x="48" y="39" width="17" height="39" rx="4" fill="#9dd9d5"/><rect x="77" y="19" width="17" height="59" rx="4" fill="#087f8c"/><path d="m21 43 26-17 21 5 26-20" fill="none" stroke="#d49a2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M83 11h11v11" fill="none" stroke="#d49a2b" stroke-width="4" stroke-linecap="round"/></svg>
-                <strong>Desenvolvimento profissional</strong><span>Ver orientações ↗</span>
-              </a>
-              <a class="career-tile" href="estudantes/#outros-caminhos">
-                <svg viewBox="0 0 120 92" role="img" aria-label="Ilustração de ideias e empreendedorismo"><path d="M60 12c-18 0-29 13-29 28 0 11 6 18 14 24v10h30V64c8-6 14-13 14-24 0-15-11-28-29-28" fill="#fff0c9" stroke="#d49a2b" stroke-width="3"/><path d="M48 81h24M51 87h18" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/><path d="M60 27v24M48 39h24" stroke="#087f8c" stroke-width="4" stroke-linecap="round"/></svg>
-                <strong>Empreendedorismo e outros caminhos</strong><span>Ver possibilidades ↗</span>
-              </a>
-            </div>
-            <a class="portal-action" href="estudantes/">Ver toda a área de carreira <span aria-hidden="true">↗</span></a>
-          </article>
+          
         </div>
         <p class="section-footnote">Os conteúdos são educativos e respeitam os limites de formação, competência e regulamentação de cada profissão.</p>
       </div>
@@ -365,8 +401,12 @@
   </footer>
   <script>
     const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
-    menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    const closeDropdowns=()=>nav.querySelectorAll('.nav-dropdown.open').forEach(item=>{item.classList.remove('open');item.querySelector('.nav-drop-toggle')?.setAttribute('aria-expanded','false');});
+    menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));if(!open)closeDropdowns();});
+    nav.querySelectorAll('.nav-drop-toggle').forEach(button=>button.addEventListener('click',event=>{event.stopPropagation();const item=button.closest('.nav-dropdown');const open=!item.classList.contains('open');closeDropdowns();item.classList.toggle('open',open);button.setAttribute('aria-expanded',String(open));}));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{closeDropdowns();nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.addEventListener('click',event=>{if(!nav.contains(event.target))closeDropdowns();});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape'){closeDropdowns();nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
     document.getElementById('year').textContent=new Date().getFullYear();
   </script>
 <style id="eca-share-style">#eca-share{max-width:900px;margin:38px auto 24px;padding:22px;background:#f0f9f9;border:1px solid #cfe6e8;border-radius:18px;color:#18343b;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}#eca-share .eca-share-title{margin:0 0 6px;font-size:1.18rem;font-weight:800;color:#075e68}#eca-share p{margin:0 0 15px;color:#536d73;line-height:1.55}#eca-share .eca-share-actions{display:flex;flex-wrap:wrap;gap:10px}#eca-share a,#eca-share button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 15px;border:1px solid #087f8c;border-radius:11px;background:#fff;color:#075e68;text-decoration:none;font:700 .94rem system-ui;cursor:pointer}#eca-share .eca-primary{background:#087f8c;color:#fff}#eca-share .eca-share-status{display:block;min-height:1.4em;margin-top:10px;color:#075e68;font-size:.9rem}@media(max-width:560px){#eca-share{margin:26px 12px;padding:17px}#eca-share .eca-share-actions>*{flex:1 1 42%}}</style><section id="eca-share" aria-label="Partilhar esta página"><h2 class="eca-share-title">Gostaste deste conteúdo?</h2><p>Ajuda mais pessoas a aprender: partilha esta página.</p><div class="eca-share-actions"><button type="button" class="eca-primary" data-share="native">↗ Partilhar</button><a data-share="facebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a><a data-share="whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" data-share="copy">Copiar link</button></div><span class="eca-share-status" role="status" aria-live="polite"></span></section><script id="eca-share-script">(()=>{const root=document.getElementById('eca-share');if(!root||root.dataset.ready)return;root.dataset.ready='1';const title=document.title||'Enfermagem com Cuidado e Amor';const url=window.location.href;const quiz=/\/questionarios\//i.test(location.pathname),caso=/\/casos-clinicos\//i.test(location.pathname);const intro=quiz?'Desafia alguém a responder a este questionário!':caso?'Partilha este caso clínico e convida alguém a discutir a situação.':'Partilha este conteúdo educativo com colegas e amigos.';root.querySelector('[data-share="facebook"]').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);root.querySelector('[data-share="whatsapp"]').href='https://wa.me/?text='+encodeURIComponent(title+' — '+url);const status=root.querySelector('.eca-share-status');root.querySelector('[data-share="native"]').addEventListener('click',async()=>{if(navigator.share){try{await navigator.share({title,text:intro,url})}catch(e){if(e&&e.name!=='AbortError')status.textContent='Não foi possível abrir a partilha.'}}else status.textContent='Escolhe Facebook, WhatsApp ou Copiar link.'});root.querySelector('[data-share="copy"]').addEventListener('click',async()=>{try{if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(url);else{const f=document.createElement('textarea');f.value=url;f.style.position='fixed';f.style.opacity='0';document.body.appendChild(f);f.select();const ok=document.execCommand('copy');f.remove();if(!ok)throw Error('copy')}status.textContent='Link copiado! Já podes colá-lo.'}catch(e){status.textContent='Copia o endereço da página na barra do navegador.'}})})();</script>
