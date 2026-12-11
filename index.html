@@ -287,7 +287,61 @@
 
       </div>
     </div>
-  </main>
+  
+
+      <section class="home-feed" id="artigos-recentes" aria-labelledby="home-articles-title">
+        <div class="feed-heading">
+          <span class="kicker">Biblioteca de aprendizagem</span>
+          <h2 id="home-articles-title">Artigos em destaque</h2>
+          <p>Os três conteúdos mais recentes da nossa biblioteca.</p>
+          <span class="feed-count" id="homeArticleCount" aria-live="polite">A carregar artigos…</span>
+        </div>
+        <div class="home-article-list" id="homeArticleList">
+          <div class="feed-loading">A carregar os artigos publicados…</div>
+        </div>
+        <p class="feed-empty" id="homeArticleEmpty" hidden>Não encontrámos artigos para essa pesquisa. Experimenta outra palavra.</p>
+        <a class="portal-action feed-all" href="artigos/">Ver todos os artigos <span aria-hidden="true">→</span></a>
+      </section>
+
+    <script>
+    (function(){
+      const list=document.getElementById('homeArticleList');
+      const count=document.getElementById('homeArticleCount');
+      const empty=document.getElementById('homeArticleEmpty');
+      let items=[];
+      const normalize=value=>(value||'').toLocaleLowerCase('pt').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+      function articleImageUrl(path){
+        if(!path)return '';
+        const prefix='/enfermagem-com-cuidado-e-amor';
+        if(location.hostname.endsWith('.workers.dev'))return path.startsWith(prefix+'/')?path.slice(prefix.length):path;
+        return path.startsWith('/imagens/artigos/')?prefix+path:path;
+      }
+      function render(){
+        const visible=items;
+        list.innerHTML='';
+        visible.slice(0,3).forEach(a=>{
+          const card=document.createElement('article');card.className='home-article-card';
+          const link=document.createElement('a');link.className='home-article-image';link.href='artigos/'+encodeURIComponent((a.slug||'').trim())+'.html';
+          const img=document.createElement('img');img.src=articleImageUrl(a.image)||'imagens/quiz-estudo.svg';img.alt=a.image_alt||a.title;img.loading='lazy';link.append(img);
+          const content=document.createElement('div');content.className='home-article-content';
+          const tag=document.createElement('span');tag.className='tag';tag.textContent=a.category||'Artigo educativo';
+          const title=document.createElement('h3');const titleLink=document.createElement('a');titleLink.href=link.href;titleLink.textContent=a.title;title.append(titleLink);
+          const excerpt=document.createElement('p');excerpt.textContent=a.description||'Leia este conteúdo educativo.';
+          const meta=document.createElement('span');meta.className='home-article-date';meta.textContent=a.date?new Date(a.date).toLocaleDateString('pt-PT',{day:'2-digit',month:'short',year:'numeric'}):'Artigo publicado';
+          const read=document.createElement('a');read.className='home-read-link';read.href=link.href;read.textContent='Ler artigo →';
+          content.append(tag,title,excerpt,meta,read);card.append(link,content);list.append(card);
+        });
+        count.textContent='A mostrar '+Math.min(visible.length,3)+' de '+visible.length+' artigo(s)';
+        empty.hidden=visible.length!==0;
+        if(!visible.length)list.innerHTML='';
+      }
+      fetch('artigos/articles.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Falha ao carregar');return r.json()}).then(data=>{
+        items=(Array.isArray(data.articles)?data.articles:[]).filter(a=>a&&a.title&&a.slug).sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));
+        render();
+      }).catch(()=>{count.textContent='A biblioteca está temporariamente indisponível.';list.innerHTML='<p class="feed-loading">Visita a <a href="artigos/">biblioteca de artigos</a> para consultar os conteúdos.</p>';});
+    })();
+    </script>
+</main>
   <footer>
     <div class="wrap">
       <div class="footer-grid">
