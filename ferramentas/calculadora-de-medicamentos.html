@@ -24,6 +24,12 @@
 <button type="button" role="tab" aria-selected="true" data-tab="volume">Dose e volume</button>
 <button type="button" role="tab" aria-selected="false" data-tab="peso">Exercício por peso</button>
 <button type="button" role="tab" aria-selected="false" data-tab="gotas">Gotas por minuto</button>
+<button type="button" role="tab" aria-selected="false" data-tab="infusao">Bomba de infusão</button>
+<button type="button" role="tab" aria-selected="false" data-tab="diluicao">Diluição matemática</button>
+<button type="button" role="tab" aria-selected="false" data-tab="unidades">Conversor de unidades</button>
+<button type="button" role="tab" aria-selected="false" data-tab="comprimidos">Comprimidos</button>
+<button type="button" role="tab" aria-selected="false" data-tab="pediatria">Prática por peso</button>
+<button type="button" role="tab" aria-selected="false" data-tab="balanco">Balanço hídrico</button>
 </div>
 <section class="panel" id="volume" role="tabpanel">
 <h2>1. Exercício: dose e volume</h2><p class="muted">Pratica a relação entre uma quantidade hipotética e a concentração indicada no enunciado.</p>
@@ -52,6 +58,60 @@
 </div><button class="btn" type="button" data-calc="gotas">Calcular exercício</button>
 <div class="result" id="result-gotas" aria-live="polite"></div>
 <div class="formula">Fórmula matemática: gotas/min = (volume (mL) × fator (gotas/mL)) ÷ tempo (min).</div>
+</section>
+
+<section class="panel hidden" id="infusao" role="tabpanel">
+<h2>4. Exercício: velocidade em mL/h</h2><p class="muted">Converte um volume e um tempo fictícios numa taxa horária matemática. Não configura nem recomenda uma bomba real.</p>
+<div class="grid">
+<div class="field"><label for="inf-volume">Volume do exercício (mL)</label><input id="inf-volume" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Ex.: 500"></div>
+<div class="field"><label for="inf-hours">Tempo do exercício (horas)</label><input id="inf-hours" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Ex.: 5"></div>
+</div><button class="btn" type="button" data-calc="infusao">Calcular exercício</button><div class="result" id="result-infusao" aria-live="polite"></div>
+<div class="formula">Fórmula: taxa horária (mL/h) = volume (mL) ÷ tempo (h).</div>
+</section>
+<section class="panel hidden" id="diluicao" role="tabpanel">
+<h2>5. Exercício: proporção de diluição</h2><p class="muted">Exercício algébrico fictício com concentrações hipotéticas. O resultado não é uma instrução de reconstituição ou preparação de medicamentos.</p>
+<div class="grid">
+<div class="field"><label for="stock-conc">Concentração inicial fictícia (mg/mL)</label><input id="stock-conc" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Concentração inicial"></div>
+<div class="field"><label for="target-conc">Concentração final do exercício (mg/mL)</label><input id="target-conc" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Concentração final"></div>
+<div class="field"><label for="final-volume">Volume final hipotético (mL)</label><input id="final-volume" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Volume final"></div>
+</div><button class="btn" type="button" data-calc="diluicao">Resolver exercício</button><div class="result" id="result-diluicao" aria-live="polite"></div>
+<div class="formula">Relação matemática: C₁ × V₁ = C₂ × V₂. O cálculo pressupõe volumes aditivos apenas para fins didáticos; não deve ser aplicado à preparação real.</div>
+</section>
+<section class="panel hidden" id="unidades" role="tabpanel">
+<h2>6. Conversor de unidades</h2><p class="muted">Converte unidades de massa ou volume para praticar equivalências. Escolhe uma categoria e as unidades.</p>
+<div class="grid">
+<div class="field"><label for="unit-category">Categoria</label><select id="unit-category"><option value="mass">Massa</option><option value="volume">Volume</option></select></div>
+<div class="field"><label for="unit-value">Valor</label><input id="unit-value" type="number" min="0" step="any" inputmode="decimal" placeholder="Introduz um valor"></div>
+<div class="field"><label for="unit-from">De</label><select id="unit-from"><option value="mg">mg</option><option value="g">g</option><option value="mcg">mcg (µg)</option></select></div>
+<div class="field"><label for="unit-to">Para</label><select id="unit-to"><option value="g">g</option><option value="mg">mg</option><option value="mcg">mcg (µg)</option></select></div>
+</div><button class="btn" type="button" data-calc="unidades">Converter</button><div class="result" id="result-unidades" aria-live="polite"></div>
+<div class="formula">Equivalências: 1 g = 1 000 mg; 1 mg = 1 000 mcg. Volume: 1 L = 1 000 mL.</div>
+</section>
+<section class="panel hidden" id="comprimidos" role="tabpanel">
+<h2>7. Exercício matemático: quantidade de unidades</h2><p class="muted">Divide uma quantidade hipotética pela quantidade indicada por unidade. Não determina se um comprimido pode ser partido ou se uma apresentação é adequada.</p>
+<div class="grid">
+<div class="field"><label for="tablet-total">Quantidade do exercício (mg)</label><input id="tablet-total" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Quantidade total"></div>
+<div class="field"><label for="tablet-strength">Quantidade fictícia por unidade (mg)</label><input id="tablet-strength" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Por unidade"></div>
+</div><button class="btn" type="button" data-calc="comprimidos">Calcular exercício</button><div class="result" id="result-comprimidos" aria-live="polite"></div>
+<div class="formula">Fórmula matemática: número de unidades = quantidade total ÷ quantidade por unidade.</div>
+</section>
+<section class="panel hidden" id="pediatria" role="tabpanel">
+<h2>8. Prática de cálculo por peso (cenário fictício)</h2><p class="muted">Treino de multiplicação com dados inventados para aprendizagem. Não fornece doses pediátricas, limites de segurança nem recomendações clínicas.</p>
+<div class="grid">
+<div class="field"><label for="ped-rate">Valor fictício do enunciado (mg/kg)</label><input id="ped-rate" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Valor do exercício"></div>
+<div class="field"><label for="ped-weight">Peso fictício (kg)</label><input id="ped-weight" type="number" min="0.000001" step="any" inputmode="decimal" placeholder="Peso inventado"></div>
+</div><button class="btn" type="button" data-calc="pediatria">Resolver exercício</button><div class="result" id="result-pediatria" aria-live="polite"></div>
+<div class="formula">Fórmula matemática: valor por kg × peso fictício. Este exercício não avalia adequação, segurança ou dose de qualquer medicamento.</div>
+</section>
+<section class="panel hidden" id="balanco" role="tabpanel">
+<h2>9. Exercício: balanço hídrico</h2><p class="muted">Soma entradas e saídas fictícias e calcula a diferença matemática. Não substitui avaliação clínica nem registo assistencial.</p>
+<div class="grid">
+<div class="field"><label for="intake-oral">Entrada oral fictícia (mL)</label><input id="intake-oral" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>
+<div class="field"><label for="intake-other">Outras entradas fictícias (mL)</label><input id="intake-other" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>
+<div class="field"><label for="output-urine">Saída A fictícia (mL)</label><input id="output-urine" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>
+<div class="field"><label for="output-other">Outras saídas fictícias (mL)</label><input id="output-other" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></div>
+</div><button class="btn" type="button" data-calc="balanco">Calcular exercício</button><div class="result" id="result-balanco" aria-live="polite"></div>
+<div class="formula">Fórmula: balanço do exercício (mL) = total de entradas − total de saídas.</div>
 </section>
 <section class="panel"><h2>Antes de estudar</h2><ul><li>Confirma as unidades e os dados do enunciado.</li><li>Refaz o cálculo manualmente e compara o resultado.</li><li>Pede a um docente ou profissional competente para rever os exercícios.</li><li>Não uses estes resultados para orientar cuidados reais ou decisões de medicação.</li></ul></section>
 <a class="back" href="./">← Voltar às ferramentas de estudo</a>
@@ -83,6 +143,21 @@ if(type==='volume'){const d=num('dose'),c=num('conc');if(!d||!c)return error(typ
 if(type==='peso'){const r=num('rate'),w=num('weight');if(!r||!w)return error(type);const v=r*w;show(type,'Resultado matemático: '+fmt(v)+' mg',fmt(r)+' mg/kg × '+fmt(w)+' kg = '+fmt(v)+' mg. Este valor não representa uma recomendação de dose.')}
 if(type==='gotas'){const v=num('fluid'),f=num('factor'),t=num('minutes');if(!v||!f||!t)return error(type);const n=v*f/t;show(type,'Resultado matemático: '+fmt(n)+' gotas/min', '('+fmt(v)+' mL × '+fmt(f)+' gotas/mL) ÷ '+fmt(t)+' min = '+fmt(n)+' gotas/min.')}
 }));
+
+function val(id){const x=Number($(id).value);return Number.isFinite(x)&&x>=0?x:null}
+function needPositive(type,ids){const values=ids.map(num);if(values.some(x=>x===null)){error(type);return null}return values}
+function fmtUnit(n){return new Intl.NumberFormat('pt-PT',{maximumFractionDigits:6}).format(n)}
+document.querySelectorAll('[data-calc]').forEach(btn=>btn.addEventListener('click',()=>{
+const type=btn.dataset.calc;
+if(type==='infusao'){const a=needPositive(type,['inf-volume','inf-hours']);if(!a)return;const r=a[0]/a[1];show(type,'Resultado matemático: '+fmtUnit(r)+' mL/h',fmtUnit(a[0])+' mL ÷ '+fmtUnit(a[1])+' h = '+fmtUnit(r)+' mL/h.')}
+if(type==='diluicao'){const a=needPositive(type,['stock-conc','target-conc','final-volume']);if(!a)return;const [c1,c2,v2]=a;if(c2>c1)return show(type,'Não é possível resolver este exemplo com estes dados','Para esta demonstração de diluição, a concentração final deve ser menor ou igual à concentração inicial. Revê os valores fictícios.');const v1=(c2*v2)/c1;const diluent=v2-v1;show(type,'Volume inicial calculado: '+fmtUnit(v1)+' mL','Cálculo: ('+fmtUnit(c2)+' × '+fmtUnit(v2)+') ÷ '+fmtUnit(c1)+' = '+fmtUnit(v1)+' mL. Diferença matemática até ao volume final: '+fmtUnit(diluent)+' mL. Não utilizar para preparar soluções reais.')}
+if(type==='unidades'){const v=val('unit-value'),cat=$('unit-category').value,from=$('unit-from').value,to=$('unit-to').value;if(v===null||!Number.isFinite(v))return error(type);const factors=cat==='mass'?{mg:1,g:1000,mcg:0.001}:{mL:1,L:1000};if(!factors[from]||!factors[to])return show(type,'Unidades incompatíveis','Escolhe unidades da mesma categoria.');const r=v*factors[from]/factors[to];show(type,'Resultado: '+fmtUnit(r)+' '+to,fmtUnit(v)+' '+from+' = '+fmtUnit(r)+' '+to+'.')}
+if(type==='comprimidos'){const a=needPositive(type,['tablet-total','tablet-strength']);if(!a)return;const r=a[0]/a[1];show(type,'Resultado matemático: '+fmtUnit(r)+' unidades',fmtUnit(a[0])+' mg ÷ '+fmtUnit(a[1])+' mg por unidade = '+fmtUnit(r)+' unidades. Não indica que a apresentação possa ser dividida ou utilizada.')}
+if(type==='pediatria'){const a=needPositive(type,['ped-rate','ped-weight']);if(!a)return;const r=a[0]*a[1];show(type,'Resultado do exercício: '+fmtUnit(r)+' mg',fmtUnit(a[0])+' mg/kg × '+fmtUnit(a[1])+' kg = '+fmtUnit(r)+' mg. Valor fictício, sem significado de dose clínica.')}
+if(type==='balanco'){const ids=['intake-oral','intake-other','output-urine','output-other'];const a=ids.map(val);if(a.some(x=>x===null))return show(type,'Dados inválidos','Preenche todos os campos com zero ou um número positivo.');const ins=a[0]+a[1],outs=a[2]+a[3],r=ins-outs;show(type,'Resultado matemático: '+fmtUnit(r)+' mL','Entradas: '+fmtUnit(ins)+' mL. Saídas: '+fmtUnit(outs)+' mL. Diferença: '+fmtUnit(ins)+' − '+fmtUnit(outs)+' = '+fmtUnit(r)+' mL.')}
+}));
+$('unit-category').addEventListener('change',()=>{const mass=$('unit-category').value==='mass';const from=$('unit-from'),to=$('unit-to');from.innerHTML=mass?'<option value="mg">mg</option><option value="g">g</option><option value="mcg">mcg (µg)</option>':'<option value="mL">mL</option><option value="L">L</option>';to.innerHTML=mass?'<option value="g">g</option><option value="mg">mg</option><option value="mcg">mcg (µg)</option>':'<option value="L">L</option><option value="mL">mL</option>';});
+
 document.querySelectorAll('[data-tab]').forEach(tab=>tab.addEventListener('click',()=>{
 document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===tab)));
 document.querySelectorAll('[role="tabpanel"]').forEach(p=>p.classList.toggle('hidden',p.id!==tab.dataset.tab));
